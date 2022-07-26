@@ -65,9 +65,10 @@
  */
 
 // @lc code=start
-impl Solution {
-    pub fn array_sign(nums: Vec<i32>) -> i32 {}
-}
+    pub fn array_sign(nums: Vec<i32>) -> i32 {
+        2
+    }
+//
 // @lc code=end
 pub fn main() {
     let nums = [-1, 1, -1, 1, -1];
