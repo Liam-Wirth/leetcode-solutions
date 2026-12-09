@@ -18,8 +18,11 @@ from rich.progress import (
 )
 import concurrent.futures  # New: for multithreading
 
-# Add the directory containing api_testing.py to the Python path
-sys.path.append(os.path.join(os.path.dirname(__file__), "readme"))
+# Run from the repo root regardless of where the script is invoked from
+REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+os.chdir(REPO_ROOT)
+sys.path.insert(0, REPO_ROOT)
+sys.path.append(os.path.join(REPO_ROOT, "readme"))
 
 from readme.api_testing import (
     fetch_first_solve_date,
@@ -98,7 +101,7 @@ else:
     else:
         user_rankings = []
 
-repo_path: str = ""  # or the actual path to your repo
+repo_path: str = REPO_ROOT
 repo = git.Repo(repo_path)
 
 with Progress(
@@ -133,7 +136,9 @@ with Progress(
     # --- 3) Parse each solution file concurrently ---
     # First, gather all file paths
     file_paths = []
+    SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "target", "__pycache__", ".idea", ".vscode"}
     for root, dirs, files in os.walk("."):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for file in files:
             file_paths.append(os.path.join(root, file))
 
@@ -159,7 +164,21 @@ with Progress(
             progress.advance(parse_subtask)
     # Merge all results into the main dictionary
     for new_entries, new_revisit in results:
-        problem_entries.update(new_entries)
+        for pid, new in new_entries.items():
+            old = problem_entries.get(pid)
+            if old is None:
+                problem_entries[pid] = new
+                continue
+            old["languages"].update(new["languages"])
+            if new.get("writeup"):
+                old["writeup"] = True
+                old["writeup_path"] = new.get("writeup_path")
+            if not old.get("name"):
+                old["name"] = new["name"]
+            if not old.get("date") or old["date"] == float("inf"):
+                old["date"] = new["date"]
+            elif new["date"] is not None and new["date"] < old["date"]:
+                old["date"] = new["date"]
         revisit_count += new_revisit
     progress.update(parse_task, completed=1)
 
@@ -237,7 +256,7 @@ with Progress(
     mermaid_chart += "```\n"
     # progress.log(mermaid_chart)
 
-    subprocess.run(["python", "assets/graphrank.py"])
+    subprocess.run([sys.executable, "assets/graphrank.py"])
     if start_index != 0:
         before_table: str = "".join(content[:start_index])
         with open("README.md", "w") as file:
@@ -255,11 +274,12 @@ with Progress(
 
     if use_json:
         with open(problems_ser, "w") as f:
-            json.dump(problem_entries, f)
+            json.dump(obj=problem_entries, fp=f, indent=2, sort_keys=True)
         with open(ranking_ser, "w") as f:
-            json.dump(user_rankings, f)
+            json.dump(obj=user_rankings, fp=f, indent=2, sort_keys=True)
         with open(points_ser, "w") as f:
-            json.dump(user_points, f)
+            json.dump(obj=user_points, fp=f, indent=2, sort_keys=True)
+
     else:
         with open(problems_ser, "wb") as f:
             pickle.dump(problem_entries, f)
