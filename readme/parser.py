@@ -1,10 +1,10 @@
 from dataclasses import dataclass
 from enum import Enum
 from pathlib import Path
-from typing import Dict, List, Optional, Tuple, Any
+from typing import Dict, List, Optional, Any
 import os
 
-from readme.utils import commit_date_info, format_problem_name, tagswag
+from readme.utils import commit_date_info, format_problem_name
 
 class Language(Enum):
     RUST = "Rust"
@@ -73,21 +73,19 @@ def parse_problem_name(file_name: str, file_config: FileConfig) -> str:
 
 def parse_solution_file(
     file_path: str,
-    problem_entries: Dict[str, Any],
-    do_extra_git_searches: bool,
+    repo_path: str,
     scan_todo: bool,
-    repo_path: str
-) -> Tuple[Dict[str, Any], int]:
+) -> Dict[str, Any]:
     """
-    Parses a solution file and extracts problem information.
+    Parses a solution file. Returns {problem_id: entry}, or {} if the file isn't a solution.
     """
     file_name = Path(file_path).name
     if file_name in SKIP_FILES:
-        return problem_entries, 0
+        return {}
 
     file_config = get_file_config(file_path)
     if not file_config:
-        return problem_entries, 0
+        return {}
 
     tags: List[str] = []
     if scan_todo:
@@ -97,53 +95,23 @@ def parse_solution_file(
 
     problem_number = parse_problem_number(file_name, file_config.parse_format)
     if problem_number is None:
-        return problem_entries, 0
+        return {}
 
-    problem_name = parse_problem_name(file_name, file_config)
-    problem_id = str(problem_number)
-    revisit_count = 0
-
-    # Create entry data
-    entry_data = {
-        "name": problem_name,
+    entry: Dict[str, Any] = {
+        "name": parse_problem_name(file_name, file_config),
         "languages": {},
-        "date": float("inf"),
+        "date": None,
+        "date_source": None,
         "writeup": file_config.is_writeup,
-        "Tags": tags if tags else None
+        "Tags": tags or None,
     }
 
     if file_config.is_writeup:
-        entry_data["writeup_path"] = os.path.join("assets/writeups/", file_name)
+        entry["writeup_path"] = os.path.join("assets/writeups/", file_name)
     elif file_config.language:
-        entry_data["languages"][file_config.language.value] = file_path
-        if commit_date := commit_date_info(repo_path, file_path):
-            entry_data["date"] = commit_date
+        entry["languages"][file_config.language.value] = file_path
+        entry["date"] = commit_date_info(repo_path, file_path)
+        if entry["date"] is not None:
+            entry["date_source"] = "git"
 
-    # Update or create problem entry
-    if existing := problem_entries.get(problem_id):
-        if do_extra_git_searches and existing["date"] is not None:
-            if commit_date := commit_date_info(repo_path, file_path):
-                if commit_date < float(existing["date"]):
-                    existing["date"] = commit_date
-
-        if file_config.language and file_config.language.value not in existing["languages"]:
-            existing["languages"][file_config.language.value] = file_path
-
-        if file_config.is_writeup:
-            existing.update({
-                "writeup": True,
-                "writeup_path": entry_data["writeup_path"],
-                "Tags": tags if tags else None
-            })
-            if scan_todo:
-                revisit_count = tagswag(problem_entries, revisit_count, tags, problem_id)
-
-        if not existing["name"]:
-            existing["name"] = problem_name
-
-    else:
-        problem_entries[problem_id] = entry_data
-        if tags:
-            revisit_count = tagswag(problem_entries, revisit_count, tags, problem_id)
-
-    return problem_entries, revisit_count
+    return {str(problem_number): entry}

@@ -20,7 +20,13 @@ headers = {
     "Cookie": leetcode_session
 }
 
-transp = RequestsHTTPTransport(url="https://leetcode.com/graphql", headers=headers, use_json=True)
+transp = RequestsHTTPTransport(
+    url="https://leetcode.com/graphql",
+    headers=headers,
+    use_json=True,
+    timeout=30,
+    retries=3,
+)
 
 client = Client(
     transport=transp,

@@ -1,7 +1,8 @@
 {
   "1": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1649139757,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/1.two_sum.cpp",
       "Java": "./Java/1.two-sum.java",
@@ -13,27 +14,30 @@
   },
   "1008": {
     "Tags": null,
-    "date": 1741320514.0,
+    "date": 1741235208,
+    "date_source": "api",
     "languages": {
       "Python": "./python/construct_binary_search_tree_from_preorder_traversal_1008.py"
     },
-    "name": "Construct Binary Search Tree From Preorder Traversal",
+    "name": "Construct Binary Search Tree from Preorder Traversal",
     "slug": "construct-binary-search-tree-from-preorder-traversal",
     "writeup": false
   },
   "1026": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1670612532,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/1026.maximum-difference-between-node-and-ancestor.java"
     },
-    "name": "Maximum Difference Between Node And Ancestor",
+    "name": "Maximum Difference Between Node and Ancestor",
     "slug": "maximum-difference-between-node-and-ancestor",
     "writeup": false
   },
   "103": {
     "Tags": null,
-    "date": 1740863743.0,
+    "date": 1740859253,
+    "date_source": "api",
     "languages": {
       "Python": "./python/binary_tree_zigzag_level_order_traversal_103.py"
     },
@@ -43,7 +47,8 @@
   },
   "1051": {
     "Tags": null,
-    "date": 1738562059.0,
+    "date": 1738561957,
+    "date_source": "api",
     "languages": {
       "Python": "./python/height_checker_1051.py"
     },
@@ -53,17 +58,19 @@
   },
   "1108": {
     "Tags": null,
-    "date": 1735256605.0,
+    "date": 1735178871,
+    "date_source": "api",
     "languages": {
       "Python": "./python/defanging_an_ip_address_1108.py"
     },
-    "name": "Defanging An Ip Address",
+    "name": "Defanging an IP Address",
     "slug": "defanging-an-ip-address",
     "writeup": false
   },
   "1134": {
     "Tags": null,
-    "date": 1741320514.0,
+    "date": 1741230519,
+    "date_source": "api",
     "languages": {
       "Python": "./python/armstrong_number_1134.py"
     },
@@ -73,18 +80,20 @@
   },
   "1137": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1675114698,
+    "date_source": "api",
     "languages": {
       "C": "./C/1137.nth-tribonacci-number.c",
       "Rust": "./rust/src/nth_tribonacci_number_1137.rs"
     },
-    "name": "Nth Tribonacci Number",
+    "name": "N-th Tribonacci Number",
     "slug": "n-th-tribonacci-number",
     "writeup": false
   },
   "1143": {
     "Tags": null,
-    "date": 1706227028.0,
+    "date": 1706223296,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/longest_common_subsequence_1143.rs"
     },
@@ -94,48 +103,55 @@
   },
   "1151": {
     "Tags": null,
-    "date": 1741320514.0,
+    "date": 1741239841,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/minimum_swaps_to_group_all_1s_together_1151.rs"
     },
-    "name": "Minimum Swaps To Group All 1S Together",
+    "name": "Minimum Swaps to Group All 1's Together",
     "slug": "minimum-swaps-to-group-all-1s-together",
     "writeup": false
   },
   "1190": {
     "Tags": null,
-    "date": 1720720713.0,
+    "date": 1720720565,
+    "date_source": "api",
     "languages": {
       "Python": "./python/reverse_substrings_between_each_pair_of_parenthesis_1190.py"
     },
-    "name": "Reverse Substrings Between Each Pair Of Parenthesis",
+    "name": "Reverse Substrings Between Each Pair of Parentheses",
     "slug": "reverse-substrings-between-each-pair-of-parentheses",
     "writeup": false
   },
   "12": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1673484907,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/integer_to_roman_12.rs"
     },
-    "name": "Integer To Roman",
+    "name": "Integer to Roman",
     "slug": "integer-to-roman",
     "writeup": true,
     "writeup_path": "assets/writeups/12.md"
   },
   "1219": {
-    "Tags": null,
-    "date": 1715668592.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1715667351,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/path_with_maximum_gold_1219.rs"
     },
-    "name": "Path With Maximum Gold",
+    "name": "Path with Maximum Gold",
     "slug": "path-with-maximum-gold",
     "writeup": false
   },
   "125": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1709725238,
+    "date_source": "api",
     "languages": {
       "Python": "./python/valid_palindrome_125.py",
       "Rust": "./rust/src/valid_palindrome_125.rs"
@@ -146,17 +162,19 @@
   },
   "1261": {
     "Tags": null,
-    "date": 1740105326.0,
+    "date": 1740099876,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/1261.find_elements_in_a_contaminated_binary_tree.cpp"
     },
-    "name": "Find_Elements_In_A_Contaminated_Binary_Tree",
+    "name": "Find Elements in a Contaminated Binary Tree",
     "slug": "find-elements-in-a-contaminated-binary-tree",
     "writeup": false
   },
   "128": {
     "Tags": null,
-    "date": 1734992078.0,
+    "date": 1734989321,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/128.longest-consecutive-sequence.java",
       "Python": "./python/longest_consecutive_sequence_128.py"
@@ -167,17 +185,19 @@
   },
   "129": {
     "Tags": null,
-    "date": 1713141217.0,
+    "date": 1713141042,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/sum_root_to_leaf_numbers_129.rs"
     },
-    "name": "Sum Root To Leaf Numbers",
+    "name": "Sum Root to Leaf Numbers",
     "slug": "sum-root-to-leaf-numbers",
     "writeup": false
   },
   "1291": {
     "Tags": null,
-    "date": 1706837970.0,
+    "date": 1706837889,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/sequential_digits_1291.rs"
     },
@@ -187,49 +207,54 @@
   },
   "1299": {
     "Tags": null,
-    "date": 1741660430.0,
+    "date": 1741657254,
+    "date_source": "api",
     "languages": {
       "Python": "./python/replace_elements_with_greatest_element_on_right_side_1299.py"
     },
-    "name": "Replace Elements With Greatest Element On Right Side",
+    "name": "Replace Elements with Greatest Element on Right Side",
     "slug": "replace-elements-with-greatest-element-on-right-side",
     "writeup": false
   },
   "13": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655179144,
+    "date_source": "api",
     "languages": {
       "Ruby": "./Ruby/13.roman-to-integer.rb",
       "Rust": "./rust/src/roman_to_integer_13.rs"
     },
-    "name": "Roman To Integer",
+    "name": "Roman to Integer",
     "slug": "roman-to-integer",
     "writeup": false
   },
   "1315": {
     "Tags": null,
-    "date": 1741662482.0,
+    "date": 1741662334,
+    "date_source": "api",
     "languages": {
       "Python": "./python/sum_of_nodes_with_even-valued_grandparent_1315.py"
     },
-    "name": "Sum Of Nodes With Even Valued Grandparent",
+    "name": "Sum of Nodes with Even-Valued Grandparent",
     "slug": "sum-of-nodes-with-even-valued-grandparent",
     "writeup": false
   },
   "1346": {
     "Tags": null,
-    "date": 1733097634.0,
+    "date": 1733096222,
+    "date_source": "api",
     "languages": {
       "Python": "./python/check_if_n_and_its_double_exist_1346.py",
       "Rust": "./rust/src/check_if_n_and_its_double_exist_1346.rs"
     },
-    "name": "Check If N And Its Double Exist",
+    "name": "Check If N and Its Double Exist",
     "slug": "check-if-n-and-its-double-exist",
     "writeup": false
   },
   "136": {
     "Tags": null,
-    "date": 1707635525.0,
+    "date": 1707631783,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/single_number_136.rs"
     },
@@ -239,17 +264,19 @@
   },
   "1363": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655081145,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/1363.largest-multiple-of-three.java"
     },
-    "name": "Largest Multiple Of Three",
+    "name": "Largest Multiple of Three",
     "slug": "largest-multiple-of-three",
     "writeup": false
   },
   "14": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1656284092,
+    "date_source": "api",
     "languages": {
       "Ruby": "./Ruby/14.longest-common-prefix.rb"
     },
@@ -258,18 +285,22 @@
     "writeup": false
   },
   "1408": {
-    "Tags": null,
-    "date": 1736222920.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1736222775,
+    "date_source": "api",
     "languages": {
       "Python": "./python/string_matching_in_an_array_1408.py"
     },
-    "name": "String Matching In An Array",
+    "name": "String Matching in an Array",
     "slug": "string-matching-in-an-array",
     "writeup": false
   },
   "141": {
     "Tags": null,
-    "date": 1709728038.0,
+    "date": 1709724316,
+    "date_source": "api",
     "languages": {
       "Python": "./python/linked_list_cycle_141.py"
     },
@@ -278,18 +309,22 @@
     "writeup": false
   },
   "1422": {
-    "Tags": null,
-    "date": 1735956214.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1735953655,
+    "date_source": "api",
     "languages": {
       "Python": "./python/maximum_score_after_splitting_a_string_1422.py"
     },
-    "name": "Maximum Score After Splitting A String",
+    "name": "Maximum Score After Splitting a String",
     "slug": "maximum-score-after-splitting-a-string",
     "writeup": false
   },
   "1429": {
     "Tags": null,
-    "date": 1741660430.0,
+    "date": 1741659080,
+    "date_source": "api",
     "languages": {
       "Python": "./python/first_unique_number_1429.py"
     },
@@ -299,83 +334,91 @@
   },
   "1455": {
     "Tags": null,
-    "date": 1733098083.0,
+    "date": 1733097877,
+    "date_source": "api",
     "languages": {
       "Python": "./python/check_if_a_word_occurs_as_a_prefix_of_any_word_in_a_sentence_1455.py",
       "Rust": "./rust/src/check_if_a_word_occurs_as_a_prefix_of_any_word_in_a_sentence_1455.rs"
     },
-    "name": "Check If A Word Occurs As A Prefix Of Any Word In A Sentence",
+    "name": "Check If a Word Occurs As a Prefix of Any Word in a Sentence",
     "slug": "check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence",
     "writeup": false
   },
   "146": {
     "Tags": null,
-    "date": 1741685253.0,
+    "date": 1741679548,
+    "date_source": "api",
     "languages": {
       "Python": "./python/lru_cache_146.py"
     },
-    "name": "Lru Cache",
+    "name": "LRU Cache",
     "slug": "lru-cache",
     "writeup": false
   },
   "1470": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1656453122,
+    "date_source": "api",
     "languages": {
       "Ruby": "./Ruby/1470.shuffle-the-array.rb"
     },
-    "name": "Shuffle The Array",
+    "name": "Shuffle the Array",
     "slug": "shuffle-the-array",
     "writeup": true,
     "writeup_path": "assets/writeups/1470.md"
   },
   "1480": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654588363,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/1480.running-sum-of-1-d-array.java",
       "Ruby": "./Ruby/1480.running-sum-of-1-d-array.rb",
       "Rust": "./rust/src/running_sum_of_1_d_array_1480.rs"
     },
-    "name": "Running Sum Of 1 D Array",
+    "name": "Running Sum of 1d Array",
     "slug": "running-sum-of-1d-array",
     "writeup": true,
     "writeup_path": "assets/writeups/1480.md"
   },
   "1481": {
     "Tags": null,
-    "date": 1708056001.0,
+    "date": 1708043505,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/least_number_of_unique_integers_after_k_removals_1481.rs"
     },
-    "name": "Least Number Of Unique Integers After K Removals",
+    "name": "Least Number of Unique Integers after K Removals",
     "slug": "least-number-of-unique-integers-after-k-removals",
     "writeup": false
   },
   "1486": {
     "Tags": null,
-    "date": 1736392537.0,
+    "date": 1736392046,
+    "date_source": "api",
     "languages": {
       "Python": "./python/xor_operation_in_an_array_1486.py",
       "Rust": "./rust/src/XOR_operation_in_an_array_1486.rs"
     },
-    "name": "Xor Operation In An Array",
+    "name": "XOR Operation in an Array",
     "slug": "xor-operation-in-an-array",
     "writeup": false
   },
   "1492": {
     "Tags": null,
-    "date": 1740858072.0,
+    "date": 1740856746,
+    "date_source": "api",
     "languages": {
       "Python": "./python/the_kth_factor_of_n_1492.py"
     },
-    "name": "The Kth Factor Of N",
+    "name": "The kth Factor of n",
     "slug": "the-kth-factor-of-n",
     "writeup": false
   },
   "150": {
     "Tags": null,
-    "date": 1706586640.0,
+    "date": 1706586584,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/evaluate_reverse_polish_notation_150.rs"
     },
@@ -384,8 +427,11 @@
     "writeup": false
   },
   "1504": {
-    "Tags": null,
-    "date": 1738562059.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1738560202,
+    "date_source": "api",
     "languages": {
       "Python": "./python/count_submatrices_with_all_ones_1504.py"
     },
@@ -395,27 +441,30 @@
   },
   "1509": {
     "Tags": null,
-    "date": 1719977391.0,
+    "date": 1719977331,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/minimum_difference_between_largest_and_smallest_value_in_three_moves_1509.rs"
     },
-    "name": "Minimum Difference Between Largest And Smallest Value In Three Moves",
+    "name": "Minimum Difference Between Largest and Smallest Value in Three Moves",
     "slug": "minimum-difference-between-largest-and-smallest-value-in-three-moves",
     "writeup": false
   },
   "1512": {
     "Tags": null,
-    "date": 1736304002.0,
+    "date": 1736303547,
+    "date_source": "api",
     "languages": {
       "Python": "./python/number_of_good_pairs_1512.py"
     },
-    "name": "Number Of Good Pairs",
+    "name": "Number of Good Pairs",
     "slug": "number-of-good-pairs",
     "writeup": false
   },
   "1518": {
     "Tags": null,
-    "date": 1720324768.0,
+    "date": 1720324532,
+    "date_source": "api",
     "languages": {
       "Python": "./python/water_bottles_1518.py",
       "Rust": "./rust/src/water_bottles_1518.rs"
@@ -426,27 +475,30 @@
   },
   "1519": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1673547491,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/nodes_in_subtree_with_same_label_1519.rs"
     },
-    "name": "Nodes In Subtree With Same Label",
+    "name": "Number of Nodes in the Sub-Tree With the Same Label",
     "slug": "number-of-nodes-in-the-sub-tree-with-the-same-label",
     "writeup": false
   },
   "1524": {
     "Tags": null,
-    "date": 1740453177.0,
+    "date": 1740451108,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/1524.number_of_sub-arrays_with_odd_sum.cpp"
     },
-    "name": "Number_Of_Sub Arrays_With_Odd_Sum",
+    "name": "Number of Sub-arrays With Odd Sum",
     "slug": "number-of-sub-arrays-with-odd-sum",
     "writeup": false
   },
   "1534": {
     "Tags": null,
-    "date": 1735171707.0,
+    "date": 1735168423,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/count_good_triplets_1534.rs"
     },
@@ -456,7 +508,8 @@
   },
   "1544": {
     "Tags": null,
-    "date": 1712280005.0,
+    "date": 1712279824,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/make_the_string_great_1544.rs"
     },
@@ -465,8 +518,11 @@
     "writeup": false
   },
   "1603": {
-    "Tags": null,
-    "date": 1704750262.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1657246245.0,
+    "date_source": "git",
     "languages": {
       "Rust": "./rust/src/design_parking_system_1603.rs"
     },
@@ -476,17 +532,19 @@
   },
   "1608": {
     "Tags": null,
-    "date": 1716822513.0,
+    "date": 1716822256,
+    "date_source": "api",
     "languages": {
       "Python": "./python/special_array_with_x_elements_greather_than_or_equal_x_1608.py"
     },
-    "name": "Special Array With X Elements Greather Than Or Equal X",
+    "name": "Special Array With X Elements Greater Than or Equal X",
     "slug": "special-array-with-x-elements-greater-than-or-equal-x",
     "writeup": false
   },
   "1609": {
     "Tags": null,
-    "date": 1709193529.0,
+    "date": 1709189687,
+    "date_source": "api",
     "languages": {
       "Python": "./python/even_odd_tree_1609.py",
       "Rust": "./rust/src/even_odd_tree_1609.rs"
@@ -497,17 +555,19 @@
   },
   "1614": {
     "Tags": null,
-    "date": 1712215111.0,
+    "date": 1712191089,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/maximum_nesting_depth_of_parenthesis_1614.rs"
     },
-    "name": "Maximum Nesting Depth Of Parenthesis",
+    "name": "Maximum Nesting Depth of the Parentheses",
     "slug": "maximum-nesting-depth-of-the-parentheses",
     "writeup": false
   },
   "165": {
     "Tags": null,
-    "date": 1714780728.0,
+    "date": 1714780491,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/compare_version_numbers_165.rs"
     },
@@ -517,7 +577,8 @@
   },
   "1672": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1654380654,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/richest_customer_wealth_1672.rs"
     },
@@ -527,7 +588,8 @@
   },
   "169": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654377282,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/169.majority-element.java",
       "Rust": "./rust/src/majority_element_169.rs"
@@ -538,27 +600,30 @@
   },
   "17": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655707369,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/17.letter-combinations-of-a-phone-number.java"
     },
-    "name": "Letter Combinations Of A Phone Number",
+    "name": "Letter Combinations of a Phone Number",
     "slug": "letter-combinations-of-a-phone-number",
     "writeup": false
   },
   "1700": {
     "Tags": null,
-    "date": 1712618335.0,
+    "date": 1712618269,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/number_of_students_unable_to_eat_lunch_1700.rs"
     },
-    "name": "Number Of Students Unable To Eat Lunch",
+    "name": "Number of Students Unable to Eat Lunch",
     "slug": "number-of-students-unable-to-eat-lunch",
     "writeup": false
   },
   "1701": {
     "Tags": null,
-    "date": 1720566969.0,
+    "date": 1720566925,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/average_waiting_time_1701.rs"
     },
@@ -568,59 +633,67 @@
   },
   "1721": {
     "Tags": null,
-    "date": 1713143716.0,
+    "date": 1649127184,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/1721.swapping-nodes-in-a-linked-list.java"
     },
-    "name": "Swapping Nodes In A Linked List",
+    "name": "Swapping Nodes in a Linked List",
     "slug": "swapping-nodes-in-a-linked-list",
     "writeup": false
   },
   "1726": {
-    "Tags": null,
-    "date": 1738880863.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1738880658,
+    "date_source": "api",
     "languages": {
       "Python": "./python/tuple_with_same_product_1726.py"
     },
-    "name": "Tuple With Same Product",
+    "name": "Tuple with Same Product",
     "slug": "tuple-with-same-product",
     "writeup": false
   },
   "1750": {
     "Tags": null,
-    "date": 1709675796.0,
+    "date": 1709671388,
+    "date_source": "api",
     "languages": {
       "Python": "./python/minimum_length_of_string_after_deleting_similiar_ends_1750.py",
       "Rust": "./rust/src/minimum_length_of_string_after_deleting_similar_ends_1750.rs"
     },
-    "name": "Minimum Length Of String After Deleting Similar Ends",
+    "name": "Minimum Length of String After Deleting Similar Ends",
     "slug": "minimum-length-of-string-after-deleting-similar-ends",
     "writeup": true,
     "writeup_path": "assets/writeups/1750.md"
   },
   "1752": {
     "Tags": null,
-    "date": 1738461017.0,
+    "date": 1738460931,
+    "date_source": "api",
     "languages": {
       "Python": "./python/check_if_array_is_sorted_and_rotated_1752.py"
     },
-    "name": "Check If Array Is Sorted And Rotated",
+    "name": "Check if Array Is Sorted and Rotated",
     "slug": "check-if-array-is-sorted-and-rotated",
     "writeup": false
   },
   "1757": {
     "Tags": null,
-    "date": 1736391581.0,
+    "date": 1736303605,
+    "date_source": "api",
     "languages": {
       "SQL": "./sql/recyclable_and_low_fat_products_1757.sql"
     },
-    "name": "Recyclable And Low Fat Products",
+    "name": "Recyclable and Low Fat Products",
     "slug": "recyclable-and-low-fat-products",
     "writeup": false
   },
   "1768": {
     "Tags": null,
-    "date": 1712030729.0,
+    "date": 1712030636,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/merge_strings_alternately_1768.rs"
     },
@@ -630,17 +703,21 @@
   },
   "1780": {
     "Tags": null,
-    "date": 1741053266.0,
+    "date": 1741049069,
+    "date_source": "api",
     "languages": {
       "Python": "./python/check_if_number_is_a_sum_of_powers_of_three_1780.py"
     },
-    "name": "Check If Number Is A Sum Of Powers Of Three",
+    "name": "Check if Number is a Sum of Powers of Three",
     "slug": "check-if-number-is-a-sum-of-powers-of-three",
     "writeup": false
   },
   "1800": {
-    "Tags": null,
-    "date": 1738654347.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1738654244,
+    "date_source": "api",
     "languages": {
       "Python": "./python/maximum_ascending_subarray_sum_1800.py",
       "Rust": "./rust/src/maximum_ascending_subarray_sum_1800.rs"
@@ -650,123 +727,139 @@
     "writeup": false
   },
   "1822": {
-    "Tags": null,
-    "date": 1704750262.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1658871093,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/sign_of_the_product_of_an_array_1822.rs"
     },
-    "name": "Sign Of The Product Of An Array",
+    "name": "Sign of the Product of an Array",
     "slug": "sign-of-the-product-of-an-array",
     "writeup": false
   },
   "1823": {
-    "Tags": null,
-    "date": 1720460408.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1720460060,
+    "date_source": "api",
     "languages": {
       "Python": "./python/find_the_winner_of_the_circular_game_1823.py",
       "Rust": "./rust/src/find_the_winner_of_the_circular_game_1823.rs"
     },
-    "name": "Find The Winner Of The Circular Game",
+    "name": "Find the Winner of the Circular Game",
     "slug": "find-the-winner-of-the-circular-game",
     "writeup": false
   },
   "1827": {
     "Tags": null,
-    "date": 1718381425.0,
+    "date": 1718381059,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/minimum_operations_to_make_the_array_increasing_1827.rs"
     },
-    "name": "Minimum Operations To Make The Array Increasing",
+    "name": "Minimum Operations to Make the Array Increasing",
     "slug": "minimum-operations-to-make-the-array-increasing",
     "writeup": false
   },
   "1832": {
     "Tags": null,
-    "date": 1736391581.0,
+    "date": 1736390726,
+    "date_source": "api",
     "languages": {
       "Python": "./python/check_if_sentence_is_pangram_1832.py",
       "Rust": "./rust/src/check_if_sentene_is_pangram_1832.rs"
     },
-    "name": "Check If Sentene Is Pangram",
+    "name": "Check if the Sentence Is Pangram",
     "slug": "check-if-the-sentence-is-pangram",
     "writeup": false
   },
   "19": {
     "Tags": null,
-    "date": 1738563641.0,
+    "date": 1709533144,
+    "date_source": "api",
     "languages": {
       "Python": "./python/remove_nth_node_from_end_of_list_19.py",
       "Rust": "./rust/src/remove_nth_node_from_end_of_list_19.rs"
     },
-    "name": "Remove Nth Node From End Of List",
+    "name": "Remove Nth Node From End of List",
     "slug": "remove-nth-node-from-end-of-list",
     "writeup": false
   },
   "1910": {
     "Tags": null,
-    "date": 1740105326.0,
+    "date": 1739296726,
+    "date_source": "api",
     "languages": {
       "Python": "./python/remove_all_occurrences_of_a_substring_1910.py"
     },
-    "name": "Remove All Occurrences Of A Substring",
+    "name": "Remove All Occurrences of a Substring",
     "slug": "remove-all-occurrences-of-a-substring",
     "writeup": false
   },
   "1915": {
     "Tags": null,
-    "date": 1714905529.0,
+    "date": 1714505595,
+    "date_source": "api",
     "languages": {
       "Python": "./python/number_of_wonderful_substrings_1915.py"
     },
-    "name": "Number Of Wonderful Substrings",
+    "name": "Number of Wonderful Substrings",
     "slug": "number-of-wonderful-substrings",
     "writeup": false
   },
   "1920": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654587737,
+    "date_source": "api",
     "languages": {
       "Ruby": "./Ruby/1920.build-array-from-permutation.rb",
       "Rust": "./rust/src/build_array_from_permutation_1920.rs"
     },
-    "name": "Build Array From Permutation",
+    "name": "Build Array from Permutation",
     "slug": "build-array-from-permutation",
     "writeup": false
   },
   "1930": {
     "Tags": null,
-    "date": 1736385308.0,
+    "date": 1735953457,
+    "date_source": "api",
     "languages": {
       "Python": "./python/unique_length_3_palindromic_subsequences_1930.py"
     },
-    "name": "Unique Length 3 Palindromic Subsequences",
+    "name": "Unique Length-3 Palindromic Subsequences",
     "slug": "unique-length-3-palindromic-subsequences",
     "writeup": false
   },
   "1961": {
     "Tags": null,
-    "date": 1736391581.0,
+    "date": 1736389431,
+    "date_source": "api",
     "languages": {
       "Python": "./python/check_if_string_is_a_prefix_of_array_1961.py",
       "Rust": "./rust/src/check_if_string_is_a_prefix_of_array_1961.rs"
     },
-    "name": "Check If String Is A Prefix Of Array",
+    "name": "Check If String Is a Prefix of Array",
     "slug": "check-if-string-is-a-prefix-of-array",
     "writeup": false
   },
   "1971": {
     "Tags": null,
-    "date": 1714905529.0,
+    "date": 1713742024,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/1971.find-if-path-exists-in-graph.cpp"
     },
-    "name": "Find If Path Exists In Graph",
+    "name": "Find if Path Exists in Graph",
     "slug": "find-if-path-exists-in-graph",
     "writeup": false
   },
   "198": {
     "Tags": null,
-    "date": 1705908032.0,
+    "date": 1706020136,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/house_robber_198.rs"
     },
@@ -776,7 +869,8 @@
   },
   "1980": {
     "Tags": null,
-    "date": 1740105326.0,
+    "date": 1740100802,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/1980.find_unique_binary_string.cpp",
       "Python": "./python/find_unique_binary_string_1980.py",
@@ -789,17 +883,21 @@
   },
   "1992": {
     "Tags": null,
-    "date": 1714905529.0,
+    "date": 1713657493,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/1992.find-all-groups-of-farmland.cpp"
     },
-    "name": "Find All Groups Of Farmland",
+    "name": "Find All Groups of Farmland",
     "slug": "find-all-groups-of-farmland",
     "writeup": false
   },
   "1995": {
-    "Tags": null,
-    "date": 1735171707.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1735169361,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/count_special_quadruplets_1995.rs"
     },
@@ -809,7 +907,8 @@
   },
   "2": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1734670379,
+    "date_source": "api",
     "languages": {
       "C": "./C/2.add-two-numbers.c",
       "Java": "./Java/2.add-two-numbers.java",
@@ -821,7 +920,8 @@
   },
   "20": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655316212,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/20.valid-parentheses.java"
     },
@@ -831,38 +931,44 @@
   },
   "200": {
     "Tags": null,
-    "date": 1741367090.0,
+    "date": 1713549124,
+    "date_source": "api",
     "languages": {
       "Python": "./python/number_of_islands_200.py"
     },
-    "name": "Number Of Islands",
+    "name": "Number of Islands",
     "slug": "number-of-islands",
     "writeup": false
   },
   "2000": {
     "Tags": null,
-    "date": 1714689947.0,
+    "date": 1714604272,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/reverse_prefix_of_word_2000.rs"
     },
-    "name": "Reverse Prefix Of Word",
+    "name": "Reverse Prefix of Word",
     "slug": "reverse-prefix-of-word",
     "writeup": false
   },
   "2011": {
     "Tags": null,
-    "date": 1735256605.0,
+    "date": 1735178469,
+    "date_source": "api",
     "languages": {
       "Python": "./python/final_value_of_variable_after_performing_operations_2011.py",
       "Rust": "./rust/src/final_value_of_variable_after_performing_operations_2011.rs"
     },
-    "name": "Final Value Of Variable After Performing Operations",
+    "name": "Final Value of Variable After Performing Operations",
     "slug": "final-value-of-variable-after-performing-operations",
     "writeup": false
   },
   "2017": {
-    "Tags": null,
-    "date": 1737421037.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1737420977,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/grid_game_2017.rs"
     },
@@ -872,7 +978,8 @@
   },
   "205": {
     "Tags": null,
-    "date": 1712030322.0,
+    "date": 1712030221,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/isomorphic_strings_205.rs"
     },
@@ -882,17 +989,19 @@
   },
   "2058": {
     "Tags": null,
-    "date": 1720167252.0,
+    "date": 1720167088,
+    "date_source": "api",
     "languages": {
       "Python": "./python/find_minimum_and_maximum_number_of_nodes_between_critical_points_2058.py"
     },
-    "name": "Find Minimum And Maximum Number Of Nodes Between Critical Points",
+    "name": "Find the Minimum and Maximum Number of Nodes Between Critical Points",
     "slug": "find-the-minimum-and-maximum-number-of-nodes-between-critical-points",
     "writeup": false
   },
   "206": {
     "Tags": null,
-    "date": 1741660430.0,
+    "date": 1711050154,
+    "date_source": "api",
     "languages": {
       "Python": "./python/reverse_linked_list_206.py"
     },
@@ -902,7 +1011,8 @@
   },
   "207": {
     "Tags": null,
-    "date": 1738027304.0,
+    "date": 1737743976,
+    "date_source": "api",
     "languages": {
       "Python": "./python/course_schedule_207.py",
       "Rust": "./rust/src/course_schedule_207.rs"
@@ -911,9 +1021,21 @@
     "slug": "course-schedule",
     "writeup": false
   },
+  "208": {
+    "Tags": null,
+    "date": 1796858049,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/208.implement_trie_prefix_tree.cpp"
+    },
+    "name": "Implement Trie (Prefix Tree)",
+    "slug": "implement-trie-prefix-tree",
+    "writeup": false
+  },
   "21": {
     "Tags": null,
-    "date": 1738563641.0,
+    "date": 1690561486,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/merge_two_sorted_lists_21.rs"
     },
@@ -924,79 +1046,89 @@
   "210": {
     "Tags": null,
     "date": 1738027304.0,
+    "date_source": "git",
     "languages": {
       "Rust": "./rust/src/course_schedule_ii_210.rs"
     },
-    "name": "Course Schedule Ii",
+    "name": "Course Schedule II",
     "slug": "course-schedule-ii",
     "writeup": false
   },
   "2108": {
     "Tags": null,
-    "date": 1707791123.0,
+    "date": 1707787400,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_first_palindromic_string_in_the_array_2108.rs"
     },
-    "name": "Find First Palindromic String In The Array",
+    "name": "Find First Palindromic String in the Array",
     "slug": "find-first-palindromic-string-in-the-array",
     "writeup": false
   },
   "2114": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1656733292,
+    "date_source": "api",
     "languages": {
       "Ruby": "./Ruby/2114.maximum-number-of-words-found-in-sentences.rb"
     },
-    "name": "Maximum Number Of Words Found In Sentences",
+    "name": "Maximum Number of Words Found in Sentences",
     "slug": "maximum-number-of-words-found-in-sentences",
     "writeup": false
   },
   "2115": {
-    "Tags": null,
-    "date": 1742589450.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1742586835,
+    "date_source": "api",
     "languages": {
       "Python": "./python/find_all_possible_recipes_from_given_supplies_2115.py"
     },
-    "name": "Find All Possible Recipes From Given Supplies",
+    "name": "Find All Possible Recipes from Given Supplies",
     "slug": "find-all-possible-recipes-from-given-supplies",
     "writeup": false
   },
   "2116": {
     "Tags": null,
-    "date": 1736647015.0,
+    "date": 1736646684,
+    "date_source": "api",
     "languages": {
       "Python": "./python/check_if_a_parenthesis_string_can_be_valid_2116.py",
       "Rust": "./rust/src/check_if_a_parenthesis_string_can_be_valid_2116.rs"
     },
-    "name": "Check If A Parenthesis String Can Be Valid",
+    "name": "Check if a Parentheses String Can Be Valid",
     "slug": "check-if-a-parentheses-string-can-be-valid",
     "writeup": true,
     "writeup_path": "assets/writeups/2116.md"
   },
   "2149": {
     "Tags": null,
-    "date": 1707876225.0,
+    "date": 1707872279,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/rearrange_array_elements_by_sign_2149.rs"
     },
-    "name": "Rearrange Array Elements By Sign",
+    "name": "Rearrange Array Elements by Sign",
     "slug": "rearrange-array-elements-by-sign",
     "writeup": true,
     "writeup_path": "assets/writeups/2149.md"
   },
   "2161": {
     "Tags": null,
-    "date": 1740969712.0,
+    "date": 1740969611,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/partition_array_according_to_given_pivot_2161.rs"
     },
-    "name": "Partition Array According To Given Pivot",
+    "name": "Partition Array According to Given Pivot",
     "slug": "partition-array-according-to-given-pivot",
     "writeup": false
   },
   "217": {
     "Tags": null,
-    "date": 1707601214.0,
+    "date": 1707594260,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/contains_duplicate_217.rs"
     },
@@ -1006,40 +1138,44 @@
   },
   "2181": {
     "Tags": null,
-    "date": 1720346907.0,
+    "date": 1720346757,
+    "date_source": "api",
     "languages": {
       "Python": "./python/merge_nodes_in_between_zeros_2181.py",
       "Rust": "./rust/src/merge_nodes_in_between_zeros_2181.rs"
     },
-    "name": "Merge Nodes In Between Zeros",
+    "name": "Merge Nodes in Between Zeros",
     "slug": "merge-nodes-in-between-zeros",
     "writeup": false
   },
   "2185": {
     "Tags": null,
-    "date": 1736385308.0,
+    "date": 1736382907,
+    "date_source": "api",
     "languages": {
       "Python": "./python/counting_words_with_a_given_prefix_2185.py",
       "Racket": "./racket/counting_words_with_a_given_prefix_2185.rkt",
       "Rust": "./rust/src/counting_words_with_a_given_prefix_2185.rs"
     },
-    "name": "Counting Words With A Given Prefix",
+    "name": "Counting Words With a Given Prefix",
     "slug": "counting-words-with-a-given-prefix",
     "writeup": false
   },
   "2202": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654986658,
+    "date_source": "api",
     "languages": {
       "Ruby": "./Ruby/2202.maximize-the-topmost-element-after-k-moves.rb"
     },
-    "name": "Maximize The Topmost Element After K Moves",
+    "name": "Maximize the Topmost Element After K Moves",
     "slug": "maximize-the-topmost-element-after-k-moves",
     "writeup": false
   },
   "2206": {
     "Tags": null,
-    "date": 1742181423.0,
+    "date": 1742181380,
+    "date_source": "api",
     "languages": {
       "Python": "./python/divide_array_into_equal_pairs_2206.py"
     },
@@ -1049,17 +1185,19 @@
   },
   "2222": {
     "Tags": null,
-    "date": 1741367090.0,
+    "date": 1741332130,
+    "date_source": "api",
     "languages": {
       "Python": "./python/number_of_ways_to_select_buildings_2222.py"
     },
-    "name": "Number Of Ways To Select Buildings",
+    "name": "Number of Ways to Select Buildings",
     "slug": "number-of-ways-to-select-buildings",
     "writeup": false
   },
   "2235": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654297966,
+    "date_source": "api",
     "languages": {
       "C": "./C/2235.add-two-integers.c",
       "Java": "./Java/2235.add-two-integers.java",
@@ -1071,17 +1209,21 @@
   },
   "2236": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1657245838,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/root_equals_sum_of_children_2236.rs"
     },
-    "name": "Root Equals Sum Of Children",
+    "name": "Root Equals Sum of Children",
     "slug": "root-equals-sum-of-children",
     "writeup": false
   },
   "2246": {
-    "Tags": null,
-    "date": 1704750262.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1673573052,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/longest_path_with_different_adjacent_characters_2246.rs"
     },
@@ -1091,7 +1233,8 @@
   },
   "2255": {
     "Tags": null,
-    "date": 1736385308.0,
+    "date": 1736383639,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/2255.count_prefixes_of_a_given_string.cpp",
       "Java": "./Java/2255.count_prefixes_of_a_given_string.java",
@@ -1099,45 +1242,51 @@
       "Ruby": "./Ruby/2255.count_prefixes_of_a_given_string.rb",
       "Rust": "./rust/src/count_prefixes_of_a_given_string_2255.rs"
     },
-    "name": "Count Prefixes Of A Given String",
+    "name": "Count Prefixes of a Given String",
     "slug": "count-prefixes-of-a-given-string",
     "writeup": true,
     "writeup_path": "assets/writeups/2255.md"
   },
   "2270": {
-    "Tags": null,
-    "date": 1735956214.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1735953932,
+    "date_source": "api",
     "languages": {
       "Python": "./python/number_of_ways_to_split_array_2270.py"
     },
-    "name": "Number Of Ways To Split Array",
+    "name": "Number of Ways to Split Array",
     "slug": "number-of-ways-to-split-array",
     "writeup": false
   },
   "231": {
     "Tags": null,
-    "date": 1708309407.0,
+    "date": 1708305697,
+    "date_source": "api",
     "languages": {
       "Python": "./python/power_of_two_231.py"
     },
-    "name": "Power Of Two",
+    "name": "Power of Two",
     "slug": "power-of-two",
     "writeup": true,
     "writeup_path": "assets/writeups/231.md"
   },
   "232": {
     "Tags": null,
-    "date": 1706531113.0,
+    "date": 1706527483,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/implement_queue_using_stacks_232.rs"
     },
-    "name": "Implement Queue Using Stacks",
+    "name": "Implement Queue using Stacks",
     "slug": "implement-queue-using-stacks",
     "writeup": false
   },
   "2331": {
     "Tags": null,
-    "date": 1716020466.0,
+    "date": 1715901656,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/evaluate_boolean_binary_tree_2331.rs"
     },
@@ -1147,7 +1296,8 @@
   },
   "234": {
     "Tags": null,
-    "date": 1738617542.0,
+    "date": 1738616422,
+    "date_source": "api",
     "languages": {
       "Python": "./python/palindrome_linked_list_234.py",
       "Rust": "./rust/src/palindrome_linked_list_234.rs"
@@ -1158,50 +1308,59 @@
     "writeup_path": "assets/writeups/234.md"
   },
   "2349": {
-    "Tags": null,
-    "date": 1738982115.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1738981714,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/design_a_number_container_system_2349.rs"
     },
-    "name": "Design A Number Container System",
+    "name": "Design a Number Container System",
     "slug": "design-a-number-container-system",
     "writeup": false
   },
   "2356": {
     "Tags": null,
-    "date": 1736391581.0,
+    "date": 1736303775,
+    "date_source": "api",
     "languages": {
       "SQL": "./sql/number_of_unique_subjects_taught_by_each_teacher_2356.sql"
     },
-    "name": "Number Of Unique Subjects Taught By Each Teacher",
+    "name": "Number of Unique Subjects Taught by Each Teacher",
     "slug": "number-of-unique-subjects-taught-by-each-teacher",
     "writeup": false
   },
   "2364": {
     "Tags": null,
-    "date": 1739088637.0,
+    "date": 1739088562,
+    "date_source": "api",
     "languages": {
       "Python": "./python/count_number_of_bad_pairs_2364.py",
       "Rust": "./rust/src/count_number_of_bad_pairs_2364.rs"
     },
-    "name": "Count Number Of Bad Pairs",
+    "name": "Count Number of Bad Pairs",
     "slug": "count-number-of-bad-pairs",
     "writeup": false
   },
   "237": {
     "Tags": null,
-    "date": 1714904690.0,
+    "date": 1714900488,
+    "date_source": "api",
     "languages": {
       "C": "./C/237.delete-node-in-linked-list.c",
       "Python": "./python/delete_node_in_linked_list_237.py"
     },
-    "name": "Delete Node In Linked List",
+    "name": "Delete Node in a Linked List",
     "slug": "delete-node-in-a-linked-list",
     "writeup": false
   },
   "2370": {
-    "Tags": null,
-    "date": 1714046787.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1714044385,
+    "date_source": "api",
     "languages": {
       "Python": "./python/longest_ideal_subsequence_2370.py",
       "Rust": "./rust/src/longest_ideal_subsequence_2370.rs"
@@ -1212,70 +1371,77 @@
   },
   "2373": {
     "Tags": null,
-    "date": 1715560819.0,
+    "date": 1715545489,
+    "date_source": "api",
     "languages": {
       "Python": "./python/largest_local_values_in_a_matrix_2373.py",
       "Rust": "./rust/src/largest_local_values_in_a_matrix_2373.rs"
     },
-    "name": "Largest Local Values In A Matrix",
+    "name": "Largest Local Values in a Matrix",
     "slug": "largest-local-values-in-a-matrix",
     "writeup": false
   },
   "2379": {
     "Tags": null,
-    "date": 1741660430.0,
+    "date": 1741402445,
+    "date_source": "api",
     "languages": {
       "Python": "./python/minimum_recolors_to_get_k_consecutive_black_blocks_2379.py"
     },
-    "name": "Minimum Recolors To Get K Consecutive Black Blocks",
+    "name": "Minimum Recolors to Get K Consecutive Black Blocks",
     "slug": "minimum-recolors-to-get-k-consecutive-black-blocks",
     "writeup": false
   },
   "238": {
     "Tags": null,
-    "date": 1734992078.0,
+    "date": 1710476246,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/238.product-of-array-except-self.cpp"
     },
-    "name": "Product Of Array Except Self",
+    "name": "Product of Array Except Self",
     "slug": "product-of-array-except-self",
     "writeup": false
   },
   "2381": {
     "Tags": null,
-    "date": 1736039284.0,
+    "date": 1736039125,
+    "date_source": "api",
     "languages": {
       "Python": "./python/shifting_letters_ii_2381.py",
       "Rust": "./rust/src/shifting_letters_ii_2381.rs"
     },
-    "name": "Shifting Letters Ii",
+    "name": "Shifting Letters II",
     "slug": "shifting-letters-ii",
     "writeup": false
   },
   "2415": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1670616192,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/2415.reverse-odd-levels-of-binary-tree.cpp",
       "Java": "./Java/2415.reverse-odd-levels-of-binary-tree.java"
     },
-    "name": "Reverse Odd Levels Of Binary Tree",
+    "name": "Reverse Odd Levels of Binary Tree",
     "slug": "reverse-odd-levels-of-binary-tree",
     "writeup": false
   },
   "2418": {
     "Tags": null,
-    "date": 1721690489.0,
+    "date": 1721690451,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/sort_the_people_2418.rs"
     },
-    "name": "Sort The People",
+    "name": "Sort the People",
     "slug": "sort-the-people",
     "writeup": false
   },
   "242": {
     "Tags": null,
-    "date": 1707608245.0,
+    "date": 1707597522,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/valid_anagram_242.rs"
     },
@@ -1285,119 +1451,133 @@
   },
   "2429": {
     "Tags": null,
-    "date": 1736906496.0,
+    "date": 1736906443,
+    "date_source": "api",
     "languages": {
       "Python": "./python/minimize_xor_2429.py"
     },
-    "name": "Minimize Xor",
+    "name": "Minimize XOR",
     "slug": "minimize-xor",
     "writeup": false
   },
   "2441": {
     "Tags": null,
-    "date": 1715561002.0,
+    "date": 1714689366,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/largest_postive_integer_that_exists_with_its_negative_2441.rs"
     },
-    "name": "Largest Postive Integer That Exists With Its Negative",
+    "name": "Largest Positive Integer That Exists With Its Negative",
     "slug": "largest-positive-integer-that-exists-with-its-negative",
     "writeup": false
   },
   "2460": {
     "Tags": null,
-    "date": 1740804129.0,
+    "date": 1740804079,
+    "date_source": "api",
     "languages": {
       "Python": "./python/apply_operations_to_an_array_2460.py"
     },
-    "name": "Apply Operations To An Array",
+    "name": "Apply Operations to an Array",
     "slug": "apply-operations-to-an-array",
     "writeup": false
   },
   "2467": {
-    "Tags": null,
-    "date": 1740426385.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1740426098,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/2467.most_profitable_path_in_a_tree.cpp"
     },
-    "name": "Most_Profitable_Path_In_A_Tree",
+    "name": "Most Profitable Path in a Tree",
     "slug": "most-profitable-path-in-a-tree",
     "writeup": false
   },
   "2471": {
     "Tags": null,
-    "date": 1734914342.0,
+    "date": 1734914297,
+    "date_source": "api",
     "languages": {
       "Python": "./python/minimum_number_of_operations_to_sort_a_binary_tree_by_level_2471.py"
     },
-    "name": "Minimum Number Of Operations To Sort A Binary Tree By Level",
+    "name": "Minimum Number of Operations to Sort a Binary Tree by Level",
     "slug": "minimum-number-of-operations-to-sort-a-binary-tree-by-level",
     "writeup": false
   },
   "2485": {
     "Tags": null,
-    "date": 1710451439.0,
+    "date": 1710451201,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_pivot_integer_2485.rs"
     },
-    "name": "Find Pivot Integer",
+    "name": "Find the Pivot Integer",
     "slug": "find-the-pivot-integer",
     "writeup": false
   },
   "2486": {
     "Tags": null,
-    "date": 1717400717.0,
+    "date": 1717398622,
+    "date_source": "api",
     "languages": {
       "Python": "./python/append_characters_to_string_to_make_subsequence_2486.py"
     },
-    "name": "Append Characters To String To Make Subsequence",
+    "name": "Append Characters to String to Make Subsequence",
     "slug": "append-characters-to-string-to-make-subsequence",
     "writeup": false
   },
   "2487": {
     "Tags": null,
-    "date": 1715055550.0,
+    "date": 1715055483,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/remove_nodes_from_a_linked_list_2487.rs"
     },
-    "name": "Remove Nodes From A Linked List",
+    "name": "Remove Nodes From Linked List",
     "slug": "remove-nodes-from-linked-list",
     "writeup": false
   },
   "2520": {
     "Tags": null,
-    "date": 1736391581.0,
+    "date": 1736391186,
+    "date_source": "api",
     "languages": {
       "Python": "./python/count_the_digits_that_divide_a_number_2520.py",
       "Rust": "./rust/src/count_the_digits_that_divide_a_number_2520.rs"
     },
-    "name": "Count The Digits That Divide A Number",
+    "name": "Count the Digits That Divide a Number",
     "slug": "count-the-digits-that-divide-a-number",
     "writeup": false
   },
   "2523": {
     "Tags": null,
-    "date": 1741320514.0,
+    "date": 1741320398,
+    "date_source": "api",
     "languages": {
       "Python": "./python/closest_prime_numbers_in_range_2523.py"
     },
-    "name": "Closest Prime Numbers In Range",
+    "name": "Closest Prime Numbers in Range",
     "slug": "closest-prime-numbers-in-range",
     "writeup": false
   },
   "2535": {
     "Tags": null,
-    "date": 1736392537.0,
+    "date": 1736391685,
+    "date_source": "api",
     "languages": {
       "Python": "./python/difference_between_element_sum_and_digit_sum_of_an_array_2535.py",
       "Rust": "./rust/src/difference_between_element_sum_and_digit_sum_of_an_array_2535.rs"
     },
-    "name": "Difference Between Element Sum And Digit Sum Of An Array",
+    "name": "Difference Between Element Sum and Digit Sum of an Array",
     "slug": "difference-between-element-sum-and-digit-sum-of-an-array",
     "writeup": false
   },
   "2540": {
     "Tags": null,
-    "date": 1709952333.0,
+    "date": 1709951033,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/minimum_common_value_2540.rs"
     },
@@ -1407,27 +1587,32 @@
   },
   "2559": {
     "Tags": null,
-    "date": 1735956214.0,
+    "date": 1735953805,
+    "date_source": "api",
     "languages": {
       "Python": "./python/count_vowel_strings_in_ranges_2559.py"
     },
-    "name": "Count Vowel Strings In Ranges",
+    "name": "Count Vowel Strings in Ranges",
     "slug": "count-vowel-strings-in-ranges",
     "writeup": false
   },
   "2579": {
     "Tags": null,
-    "date": 1741142014.0,
+    "date": 1741141839,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/count_total_number_of_colored_cells_2579.rs"
     },
-    "name": "Count Total Number Of Colored Cells",
+    "name": "Count Total Number of Colored Cells",
     "slug": "count-total-number-of-colored-cells",
     "writeup": false
   },
   "258": {
-    "Tags": null,
-    "date": 1735256605.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1735179341,
+    "date_source": "api",
     "languages": {
       "Python": "./python/add_digits_258.py"
     },
@@ -1437,40 +1622,46 @@
   },
   "2582": {
     "Tags": null,
-    "date": 1720255140.0,
+    "date": 1720254874,
+    "date_source": "api",
     "languages": {
       "Python": "./python/pass_the_pillow_2582.py",
       "Rust": "./rust/src/pass_the_pillow_2582.rs"
     },
-    "name": "Pass The Pillow",
+    "name": "Pass the Pillow",
     "slug": "pass-the-pillow",
     "writeup": false
   },
   "2594": {
     "Tags": null,
-    "date": 1742168630.0,
+    "date": 1742167969,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/minimum_time_to_repair_cars_2594.rs"
     },
-    "name": "Minimum Time To Repair Cars",
+    "name": "Minimum Time to Repair Cars",
     "slug": "minimum-time-to-repair-cars",
     "writeup": false
   },
   "26": {
-    "Tags": null,
-    "date": 1673906820.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1668236065,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/26.remove-duplicates-from-sorted-array.java",
       "Python": "./python/remove_duplicates_from_sorted_array_26.py",
       "Rust": "./rust/src/remove-duplicates-from-sorted-array_26.rs"
     },
-    "name": "Remove Duplicates From Sorted Array",
+    "name": "Remove Duplicates from Sorted Array",
     "slug": "remove-duplicates-from-sorted-array",
     "writeup": false
   },
   "2627": {
     "Tags": null,
-    "date": 1736391581.0,
+    "date": 1736297906,
+    "date_source": "api",
     "languages": {
       "JavaScript": "./JS/debounce_2627.js"
     },
@@ -1480,7 +1671,8 @@
   },
   "2652": {
     "Tags": null,
-    "date": 1736392537.0,
+    "date": 1736391903,
+    "date_source": "api",
     "languages": {
       "Python": "./python/sum_multiples_2652.py",
       "Rust": "./rust/src/sum_multiples_2652.rs"
@@ -1491,27 +1683,30 @@
   },
   "2658": {
     "Tags": null,
-    "date": 1738027304.0,
+    "date": 1738027269,
+    "date_source": "api",
     "languages": {
       "Python": "./python/maximum_number_of_fish_in_a_grid_2658.py"
     },
-    "name": "Maximum Number Of Fish In A Grid",
+    "name": "Maximum Number of Fish in a Grid",
     "slug": "maximum-number-of-fish-in-a-grid",
     "writeup": false
   },
   "2661": {
     "Tags": null,
-    "date": 1737417059.0,
+    "date": 1737416946,
+    "date_source": "api",
     "languages": {
       "Python": "./python/first_completely_painted_row_or_column_2661.py"
     },
-    "name": "First Completely Painted Row Or Column",
+    "name": "First Completely Painted Row or Column",
     "slug": "first-completely-painted-row-or-column",
     "writeup": false
   },
   "268": {
     "Tags": null,
-    "date": 1708394670.0,
+    "date": 1708388785,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/missing_number_268.rs"
     },
@@ -1521,7 +1716,8 @@
   },
   "2696": {
     "Tags": null,
-    "date": 1732748542.0,
+    "date": 1732748491,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/minimum_string_length_after_removing_substrings_2696.rs"
     },
@@ -1531,7 +1727,8 @@
   },
   "27": {
     "Tags": null,
-    "date": 1735171707.0,
+    "date": 1735169868,
+    "date_source": "api",
     "languages": {
       "Python": "./python/remove_element_27.py",
       "Rust": "./rust/src/remove_element_27.rs"
@@ -1541,111 +1738,128 @@
     "writeup": false
   },
   "271": {
-    "Tags": null,
+    "Tags": [
+      "Revisit"
+    ],
     "date": 1715315742.0,
+    "date_source": "git",
     "languages": {
       "Python": "./python/encode_and_decode_strings_271.py"
     },
-    "name": "Encode And Decode Strings",
+    "name": "Encode and Decode Strings",
     "slug": "encode-and-decode-strings",
     "writeup": false
   },
   "2715": {
     "Tags": null,
-    "date": 1736304002.0,
+    "date": 1736303680,
+    "date_source": "api",
     "languages": {
       "JavaScript": "./JS/timeout_cancelation_2715.js"
     },
-    "name": "Timeout Cancelation",
+    "name": "Timeout Cancellation",
     "slug": "timeout-cancellation",
     "writeup": false
   },
   "2769": {
     "Tags": null,
-    "date": 1736304002.0,
+    "date": 1736303489,
+    "date_source": "api",
     "languages": {
       "Python": "./python/find_the_maximum_acheivable_number_2769.py"
     },
-    "name": "Find The Maximum Acheivable Number",
+    "name": "Find the Maximum Achievable Number",
     "slug": "find-the-maximum-achievable-number",
     "writeup": false
   },
   "2787": {
     "Tags": null,
-    "date": 1754967436.0,
+    "date": 1754966059,
+    "date_source": "api",
     "languages": {
       "Python": "./python/ways_to_express_an_integer_as_sum_of_powers_2787.py"
     },
-    "name": "Ways To Express An Integer As Sum Of Powers",
+    "name": "Ways to Express an Integer as Sum of Powers",
     "slug": "ways-to-express-an-integer-as-sum-of-powers",
     "writeup": false
   },
   "2798": {
     "Tags": null,
-    "date": 1736391581.0,
+    "date": 1736391356,
+    "date_source": "api",
     "languages": {
       "Python": "./python/number_of_employees_who_meet_the_target_2798.py",
       "Rust": "./rust/src/number_of_employees_who_meet_the_target_2798.rs"
     },
-    "name": "Number Of Employees Who Meet The Target",
+    "name": "Number of Employees Who Met the Target",
     "slug": "number-of-employees-who-met-the-target",
     "writeup": false
   },
   "2799": {
-    "Tags": null,
-    "date": 1738027304.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1737958649,
+    "date_source": "api",
     "languages": {
       "Python": "./python/count_complete_subarrays_in_an_array_2799.py"
     },
-    "name": "Count Complete Subarrays In An Array",
+    "name": "Count Complete Subarrays in an Array",
     "slug": "count-complete-subarrays-in-an-array",
     "writeup": false
   },
   "28": {
     "Tags": null,
-    "date": 1712280442.0,
+    "date": 1712280287,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_index_of_first_occurence_in_string_28.rs"
     },
-    "name": "Find Index Of First Occurence In String",
+    "name": "Find the Index of the First Occurrence in a String",
     "slug": "find-the-index-of-the-first-occurrence-in-a-string",
     "writeup": false
   },
   "2807": {
     "Tags": null,
-    "date": 1736304002.0,
+    "date": 1736303357,
+    "date_source": "api",
     "languages": {
       "Python": "./python/insert_greatest_common_divisor_in_linked_list_2807.py"
     },
-    "name": "Insert Greatest Common Divisor In Linked List",
+    "name": "Insert Greatest Common Divisors in Linked List",
     "slug": "insert-greatest-common-divisors-in-linked-list",
     "writeup": false
   },
   "2812": {
-    "Tags": null,
-    "date": 1716020466.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1715802164,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_the_safest_path_in_grid_2812.rs"
     },
-    "name": "Find The Safest Path In Grid",
+    "name": "Find the Safest Path in a Grid",
     "slug": "find-the-safest-path-in-a-grid",
     "writeup": false
   },
   "2816": {
     "Tags": null,
-    "date": 1715055550.0,
+    "date": 1715055086,
+    "date_source": "api",
     "languages": {
       "C": "./C/2816.double-a-number-represented-as-a-linked-list.c",
       "Python": "./python/double_a_number_represented_as_a_linked_list_2816.py",
       "Rust": "./rust/src/double_a_number_represented_as_a_linked_list_2816.rs"
     },
-    "name": "Double A Number Represented As A Linked List",
+    "name": "Double a Number Represented as a Linked List",
     "slug": "double-a-number-represented-as-a-linked-list",
     "writeup": false
   },
   "283": {
     "Tags": null,
-    "date": 1735171707.0,
+    "date": 1735171655,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/move_zeroes_283.rs"
     },
@@ -1655,7 +1869,8 @@
   },
   "2843": {
     "Tags": null,
-    "date": 1744412728.0,
+    "date": 1744412708,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/_count_symmetric_integers_2843.rs"
     },
@@ -1665,38 +1880,42 @@
   },
   "287": {
     "Tags": null,
-    "date": 1711260696.0,
+    "date": 1711260621,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_the_duplicate_number_287.rs"
     },
-    "name": "Find The Duplicate Number",
+    "name": "Find the Duplicate Number",
     "slug": "find-the-duplicate-number",
     "writeup": false
   },
   "2870": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1704748467,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/min_operations_to_make_arr_empty_2870.rs"
     },
-    "name": "Min Operations To Make Arr Empty",
+    "name": "Minimum Number of Operations to Make Array Empty",
     "slug": "minimum-number-of-operations-to-make-array-empty",
     "writeup": false
   },
   "2894": {
     "Tags": null,
-    "date": 1736392537.0,
+    "date": 1736392257,
+    "date_source": "api",
     "languages": {
       "Python": "./python/divisible_and_non_divisible_sums_difference_2894.py",
       "Rust": "./rust/src/divisible_and_non_divisible_sums_difference_2894.rs"
     },
-    "name": "Divisible And Non Divisible Sums Difference",
+    "name": "Divisible and Non-divisible Sums Difference",
     "slug": "divisible-and-non-divisible-sums-difference",
     "writeup": false
   },
   "290": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1656463122,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/word_pattern_290.rs"
     },
@@ -1705,20 +1924,24 @@
     "writeup": false
   },
   "2940": {
-    "Tags": null,
-    "date": 1734837589.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1734837570,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/2940.find-building-where-allice-and-bob-can-meet.cpp",
       "Python": "./python/find_building_where_alice_and_bob_can_meet_2940.py",
       "Rust": "./rust/src/find_building_where_alice_and_bob_can_meet_2940.rs"
     },
-    "name": "Find Building Where Alice And Bob Can Meet",
+    "name": "Find Building Where Alice and Bob Can Meet",
     "slug": "find-building-where-alice-and-bob-can-meet",
     "writeup": false
   },
   "2942": {
     "Tags": null,
-    "date": 1722955845.0,
+    "date": 1722955176,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_words_containing_character_2942.rs"
     },
@@ -1729,27 +1952,30 @@
   "2947": {
     "Tags": null,
     "date": 1736391581.0,
+    "date_source": "git",
     "languages": {
       "Python": "./python/minimum_number_game_2947.py",
       "Rust": "./rust/src/minimum_number_game_2947.rs"
     },
-    "name": "Minimum Number Game",
+    "name": "Count Beautiful Substrings I",
     "slug": "count-beautiful-substrings-i",
     "writeup": false
   },
   "2965": {
     "Tags": null,
-    "date": 1741320514.0,
+    "date": 1741229043,
+    "date_source": "api",
     "languages": {
       "Python": "./python/find_missing_and_repeated_values_2965.py"
     },
-    "name": "Find Missing And Repeated Values",
+    "name": "Find Missing and Repeated Values",
     "slug": "find-missing-and-repeated-values",
     "writeup": false
   },
   "2966": {
     "Tags": null,
-    "date": 1706766460.0,
+    "date": 1706762802,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/divide_array_into_arrays_with_max_difference_2966.rs"
     },
@@ -1759,17 +1985,21 @@
   },
   "2971": {
     "Tags": null,
-    "date": 1708040417.0,
+    "date": 1708036743,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_polygon_with_the_largest_perimeter_2971.rs"
     },
-    "name": "Find Polygon With The Largest Perimeter",
+    "name": "Find Polygon With the Largest Perimeter",
     "slug": "find-polygon-with-the-largest-perimeter",
     "writeup": false
   },
   "3": {
-    "Tags": null,
-    "date": 1738027304.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1737957289,
+    "date_source": "api",
     "languages": {
       "Python": "./python/longest_substring_without_repeating_characters_3.py"
     },
@@ -1779,58 +2009,64 @@
   },
   "3005": {
     "Tags": null,
-    "date": 1709865320.0,
+    "date": 1709858263,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/count_elements_with_max_frequency_3005.rs"
     },
-    "name": "Count Elements With Max Frequency",
+    "name": "Count Elements With Maximum Frequency",
     "slug": "count-elements-with-maximum-frequency",
     "writeup": true,
     "writeup_path": "assets/writeups/3005.md"
   },
   "3024": {
     "Tags": null,
-    "date": 1722955845.0,
+    "date": 1722955765,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/type_of_triangle_3024.rs"
     },
-    "name": "Type Of Triangle",
+    "name": "Type of Triangle",
     "slug": "type-of-triangle",
     "writeup": false
   },
   "3028": {
     "Tags": null,
-    "date": 1707259973.0,
+    "date": 1707099108,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/ant_on_the_boundary_3028.rs"
     },
-    "name": "Ant On The Boundary",
+    "name": "Ant on the Boundary",
     "slug": "ant-on-the-boundary",
     "writeup": false
   },
   "3042": {
     "Tags": null,
-    "date": 1736297743.0,
+    "date": 1708223883,
+    "date_source": "api",
     "languages": {
       "Python": "./python/count_prefix_and_suffix_pairs_I_3042.py"
     },
-    "name": "Count Prefix And Suffix Pairs I",
+    "name": "Count Prefix and Suffix Pairs I",
     "slug": "count-prefix-and-suffix-pairs-i",
     "writeup": false
   },
   "3075": {
     "Tags": null,
-    "date": 1715239941.0,
+    "date": 1715239902,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/maximize_happiness_of_selected_children_3075.rs"
     },
-    "name": "Maximize Happiness Of Selected Children",
+    "name": "Maximize Happiness of Selected Children",
     "slug": "maximize-happiness-of-selected-children",
     "writeup": false
   },
   "310": {
     "Tags": null,
-    "date": 1714905529.0,
+    "date": 1713913083,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/310.minimum-height-trees.cpp"
     },
@@ -1840,29 +2076,32 @@
   },
   "3105": {
     "Tags": null,
-    "date": 1738558215.0,
+    "date": 1738557877,
+    "date_source": "api",
     "languages": {
       "Python": "./python/longest_strictly_increasing_or_strictly_decreasing_subarray_3105.py",
       "Rust": "./rust/src/longest_strictly_increasing_or_strictly_decreasing_subarray_3105.rs"
     },
-    "name": "Longest Strictly Increasing Or Strictly Decreasing Subarray",
+    "name": "Longest Strictly Increasing or Strictly Decreasing Subarray",
     "slug": "longest-strictly-increasing-or-strictly-decreasing-subarray",
     "writeup": false
   },
   "3110": {
     "Tags": null,
-    "date": 1717290342.0,
+    "date": 1717290302,
+    "date_source": "api",
     "languages": {
       "Elixir": "./elixir/score_of_a_string_3110.ex",
       "Rust": "./rust/src/score_of_a_string_3110.rs"
     },
-    "name": "Score Of A String",
+    "name": "Score of a String",
     "slug": "score-of-a-string",
     "writeup": false
   },
   "3151": {
     "Tags": null,
-    "date": 1738383436.0,
+    "date": 1738383383,
+    "date_source": "api",
     "languages": {
       "Python": "./python/special_array_i_3151.py"
     },
@@ -1872,58 +2111,64 @@
   },
   "3160": {
     "Tags": null,
-    "date": 1738965351.0,
+    "date": 1738965277,
+    "date_source": "api",
     "languages": {
       "Python": "./python/find_the_number_of_distinct_colors_among_the_balls_3160.py"
     },
-    "name": "Find The Number Of Distinct Colors Among The Balls",
+    "name": "Find the Number of Distinct Colors Among the Balls",
     "slug": "find-the-number-of-distinct-colors-among-the-balls",
     "writeup": false
   },
   "3190": {
     "Tags": null,
-    "date": 1736304002.0,
+    "date": 1736303868,
+    "date_source": "api",
     "languages": {
       "Python": "./python/find_minimum_operations_to_make_all_elements_divisible_by_three_3190.py"
     },
-    "name": "Find Minimum Operations To Make All Elements Divisible By Three",
+    "name": "Find Minimum Operations to Make All Elements Divisible by Three",
     "slug": "find-minimum-operations-to-make-all-elements-divisible-by-three",
     "writeup": false
   },
   "3191": {
     "Tags": null,
-    "date": 1742418047.0,
+    "date": 1742417544,
+    "date_source": "api",
     "languages": {
       "Python": "./python/minimum_operations_to_make_binary_array_elements_equal_to_one_i_3191.py",
       "Rust": "./rust/src/minimum_operations_to_make_binary_array_elements_equal_to_one_i_3191.rs"
     },
-    "name": "Minimum Operations To Make Binary Array Elements Equal To One I",
+    "name": "Minimum Operations to Make Binary Array Elements Equal to One I",
     "slug": "minimum-operations-to-make-binary-array-elements-equal-to-one-i",
     "writeup": false
   },
   "33": {
     "Tags": null,
-    "date": 1741660430.0,
+    "date": 1741654022,
+    "date_source": "api",
     "languages": {
       "Python": "./python/search_in_rotated_sorted_array_33.py"
     },
-    "name": "Search In Rotated Sorted Array",
+    "name": "Search in Rotated Sorted Array",
     "slug": "search-in-rotated-sorted-array",
     "writeup": false
   },
   "3396": {
     "Tags": null,
-    "date": 1744084927.0,
+    "date": 1744084802,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/minimum_number_of_operations_to_make_elements_in_array_distinct_3396.rs"
     },
-    "name": "Minimum Number Of Operations To Make Elements In Array Distinct",
+    "name": "Minimum Number of Operations to Make Elements in Array Distinct",
     "slug": "minimum-number-of-operations-to-make-elements-in-array-distinct",
     "writeup": false
   },
   "344": {
     "Tags": null,
-    "date": 1717289638.0,
+    "date": 1717289563,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/reverse_string_344.rs"
     },
@@ -1933,7 +2178,8 @@
   },
   "347": {
     "Tags": null,
-    "date": 1710885839.0,
+    "date": 1710885766,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/top_k_frequent_elements_347.rs"
     },
@@ -1943,17 +2189,19 @@
   },
   "349": {
     "Tags": null,
-    "date": 1710039341.0,
+    "date": 1710035668,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/intersection_of_two_arrays_349.rs"
     },
-    "name": "Intersection Of Two Arrays",
+    "name": "Intersection of Two Arrays",
     "slug": "intersection-of-two-arrays",
     "writeup": false
   },
   "35": {
     "Tags": null,
-    "date": 1738562059.0,
+    "date": 1738561424,
+    "date_source": "api",
     "languages": {
       "Python": "./python/search_insert_position_35.py"
     },
@@ -1963,7 +2211,8 @@
   },
   "36": {
     "Tags": null,
-    "date": 1734992078.0,
+    "date": 1734990816,
+    "date_source": "api",
     "languages": {
       "Python": "./python/valid_sudoku_36.py",
       "Rust": "./rust/src/valid_sudoku_36.rs"
@@ -1974,7 +2223,8 @@
   },
   "367": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655253725,
+    "date_source": "api",
     "languages": {
       "Ruby": "./Ruby/367.valid-perfect-square.rb"
     },
@@ -1984,48 +2234,53 @@
   },
   "371": {
     "Tags": null,
-    "date": 1734674211.0,
+    "date": 1734671129,
+    "date_source": "api",
     "languages": {
       "C": "./C/371.sum-of-two-integers.c"
     },
-    "name": "Sum Of Two Integers",
+    "name": "Sum of Two Integers",
     "slug": "sum-of-two-integers",
     "writeup": false
   },
   "380": {
     "Tags": null,
-    "date": 1705475519.0,
+    "date": 1705475413,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/insert_delete_get_random_380.rs"
     },
-    "name": "Insert Delete Get Random",
+    "name": "Insert Delete GetRandom O(1)",
     "slug": "insert-delete-getrandom-o1",
     "writeup": false
   },
   "387": {
     "Tags": null,
-    "date": 1707098724.0,
+    "date": 1707098683,
+    "date_source": "api",
     "languages": {
       "Python": "./python/first_unique_character_in_a_string_387.py",
       "Rust": "./rust/src/first_unique_character_in_a_string_387.rs"
     },
-    "name": "First Unique Character In A String",
+    "name": "First Unique Character in a String",
     "slug": "first-unique-character-in-a-string",
     "writeup": false
   },
   "389": {
     "Tags": null,
-    "date": 1712218760.0,
+    "date": 1712218392,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_the_difference_389.rs"
     },
-    "name": "Find The Difference",
+    "name": "Find the Difference",
     "slug": "find-the-difference",
     "writeup": false
   },
   "392": {
     "Tags": null,
-    "date": 1741145843.0,
+    "date": 1741143947,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/is_subsequence_392.rs"
     },
@@ -2034,28 +2289,33 @@
     "writeup": false
   },
   "4": {
-    "Tags": null,
-    "date": 1673906820.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1654798362,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/4.median-of-two-sorted-arrays.java"
     },
-    "name": "Median Of Two Sorted Arrays",
+    "name": "Median of Two Sorted Arrays",
     "slug": "median-of-two-sorted-arrays",
     "writeup": false
   },
   "404": {
     "Tags": null,
-    "date": 1713072474.0,
+    "date": 1713072336,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/sum_of_left_leaves_404.rs"
     },
-    "name": "Sum Of Left Leaves",
+    "name": "Sum of Left Leaves",
     "slug": "sum-of-left-leaves",
     "writeup": false
   },
   "41": {
     "Tags": null,
-    "date": 1711419719.0,
+    "date": 1711419403,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/first_missing_positive_41.rs"
     },
@@ -2065,17 +2325,19 @@
   },
   "442": {
     "Tags": null,
-    "date": 1711334339.0,
+    "date": 1711334225,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_all_duplicates_in_array_442.rs"
     },
-    "name": "Find All Duplicates In Array",
+    "name": "Find All Duplicates in an Array",
     "slug": "find-all-duplicates-in-an-array",
     "writeup": false
   },
   "451": {
     "Tags": null,
-    "date": 1707353112.0,
+    "date": 1707348855,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/sort_characters_by_frequency_451.rs"
     },
@@ -2085,7 +2347,8 @@
   },
   "46": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654997763,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/46.permutations.java"
     },
@@ -2095,7 +2358,8 @@
   },
   "48": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1670721433,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/48.rotate-image.java",
       "Ruby": "./Ruby/48.rotate-image.rb"
@@ -2106,7 +2370,8 @@
   },
   "49": {
     "Tags": null,
-    "date": 1707259973.0,
+    "date": 1707259929,
+    "date_source": "api",
     "languages": {
       "Python": "./python/group_anagrams_49.py",
       "Rust": "./rust/src/group_anagrams_49.rs"
@@ -2117,7 +2382,8 @@
   },
   "494": {
     "Tags": null,
-    "date": 1735257137.0,
+    "date": 1735257064,
+    "date_source": "api",
     "languages": {
       "Python": "./python/target_sum_494.py"
     },
@@ -2127,7 +2393,8 @@
   },
   "5": {
     "Tags": null,
-    "date": 1741149813.0,
+    "date": 1741149687,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/longest_palindromic_substring_5.rs"
     },
@@ -2137,7 +2404,8 @@
   },
   "506": {
     "Tags": null,
-    "date": 1715128139.0,
+    "date": 1715128106,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/relative_ranks_506.rs"
     },
@@ -2147,7 +2415,8 @@
   },
   "509": {
     "Tags": null,
-    "date": 1740701398.0,
+    "date": 1740700058,
+    "date_source": "api",
     "languages": {
       "Python": "./python/fibonacci_number_509.py"
     },
@@ -2157,7 +2426,8 @@
   },
   "513": {
     "Tags": null,
-    "date": 1709160923.0,
+    "date": 1709157143,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_bottom_left_tree_value_513.rs"
     },
@@ -2166,8 +2436,11 @@
     "writeup": false
   },
   "514": {
-    "Tags": null,
-    "date": 1714905529.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1714344372,
+    "date_source": "api",
     "languages": {
       "Python": "./python/freedom_trail_514.py"
     },
@@ -2177,18 +2450,20 @@
   },
   "515": {
     "Tags": null,
-    "date": 1735167577.0,
+    "date": 1735166655,
+    "date_source": "api",
     "languages": {
       "Python": "./python/find_largest_value_in_each_tree_row_515.py",
       "Rust": "./rust/src/find_largest_value_in_each_tree_row_515.rs"
     },
-    "name": "Find Largest Value In Each Tree Row",
+    "name": "Find Largest Value in Each Tree Row",
     "slug": "find-largest-value-in-each-tree-row",
     "writeup": false
   },
   "53": {
     "Tags": null,
-    "date": 1741149813.0,
+    "date": 1741146293,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/maximum_subarray_53.rs"
     },
@@ -2198,17 +2473,19 @@
   },
   "535": {
     "Tags": null,
-    "date": 1738562059.0,
+    "date": 1738560808,
+    "date_source": "api",
     "languages": {
       "Python": "./python/encode_and_decode_tinyurl_535.py"
     },
-    "name": "Encode And Decode Tinyurl",
+    "name": "Encode and Decode TinyURL",
     "slug": "encode-and-decode-tinyurl",
     "writeup": false
   },
   "57": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1673833669,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/insert_interval_57.rs"
     },
@@ -2218,27 +2495,30 @@
   },
   "58": {
     "Tags": null,
-    "date": 1711935445.0,
+    "date": 1711935216,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/length_of_last_word_58.rs"
     },
-    "name": "Length Of Last Word",
+    "name": "Length of Last Word",
     "slug": "length-of-last-word",
     "writeup": false
   },
   "59": {
     "Tags": null,
-    "date": 1741149813.0,
+    "date": 1741147443,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/spiral_matrix_ii_59.rs"
     },
-    "name": "Spiral Matrix Ii",
+    "name": "Spiral Matrix II",
     "slug": "spiral-matrix-ii",
     "writeup": false
   },
   "6": {
     "Tags": null,
-    "date": 1740863743.0,
+    "date": 1740863692,
+    "date_source": "api",
     "languages": {
       "Python": "./python/zigzag_conversion_6.py",
       "Rust": "./rust/src/zigzag_conversion_6.rs"
@@ -2249,17 +2529,21 @@
   },
   "623": {
     "Tags": null,
-    "date": 1713310660.0,
+    "date": 1713310527,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/add_one_row_to_tree_623.rs"
     },
-    "name": "Add One Row To Tree",
+    "name": "Add One Row to Tree",
     "slug": "add-one-row-to-tree",
     "writeup": false
   },
   "645": {
-    "Tags": null,
-    "date": 1705897417.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1705891217,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/set_mismatch_645.rs"
     },
@@ -2269,17 +2553,19 @@
   },
   "647": {
     "Tags": null,
-    "date": 1707601214.0,
+    "date": 1707554629,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/palindromic_strings_647.rs"
     },
-    "name": "Palindromic Strings",
+    "name": "Palindromic Substrings",
     "slug": "palindromic-substrings",
     "writeup": false
   },
   "67": {
     "Tags": null,
-    "date": 1706590617.0,
+    "date": 1706590493,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/add_binary_67.rs"
     },
@@ -2289,7 +2575,8 @@
   },
   "678": {
     "Tags": null,
-    "date": 1712529790.0,
+    "date": 1712529272,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/valid_parenthesis_string_678.rs"
     },
@@ -2299,27 +2586,30 @@
   },
   "680": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1649106751,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/680.valid-palindrome-II.java"
     },
-    "name": "Valid Palindrome Ii",
+    "name": "Valid Palindrome II",
     "slug": "valid-palindrome-ii",
     "writeup": false
   },
   "69": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655254150,
+    "date_source": "api",
     "languages": {
       "Ruby": "./Ruby/69.sqrt-x.rb"
     },
-    "name": "Sqrt X",
+    "name": "Sqrt(x)",
     "slug": "sqrtx",
     "writeup": false
   },
   "7": {
     "Tags": null,
-    "date": 1741367090.0,
+    "date": 1741366195,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/reverse_integer_7.rs"
     },
@@ -2329,7 +2619,8 @@
   },
   "709": {
     "Tags": null,
-    "date": 1736392537.0,
+    "date": 1736392423,
+    "date_source": "api",
     "languages": {
       "Python": "./python/to_lower_case_709.py",
       "Rust": "./rust/src/to_lower_case_709.rs"
@@ -2340,7 +2631,8 @@
   },
   "722": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654477840,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/722.remove-comments.java"
     },
@@ -2350,7 +2642,8 @@
   },
   "724": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1673570237,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/find_pivot_index_724.rs"
     },
@@ -2360,27 +2653,30 @@
   },
   "75": {
     "Tags": null,
-    "date": 1718209025.0,
+    "date": 1718208802,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/sort_code_75.rs"
     },
-    "name": "Sort Code",
+    "name": "Sort Colors",
     "slug": "sort-colors",
     "writeup": false
   },
   "752": {
     "Tags": null,
-    "date": 1713833838.0,
+    "date": 1713827028,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/open_the_lock_752.rs"
     },
-    "name": "Open The Lock",
+    "name": "Open the Lock",
     "slug": "open-the-lock",
     "writeup": false
   },
   "767": {
     "Tags": null,
-    "date": 1741660430.0,
+    "date": 1741564259,
+    "date_source": "api",
     "languages": {
       "Python": "./python/reorganize_string_767.py"
     },
@@ -2389,8 +2685,11 @@
     "writeup": false
   },
   "78": {
-    "Tags": null,
-    "date": 1716382210.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1716381985,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/subsets_78.rs"
     },
@@ -2399,18 +2698,22 @@
     "writeup": false
   },
   "786": {
-    "Tags": null,
-    "date": 1715319867.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1715319606,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/kth_smallest_prime_fraction_786.rs"
     },
-    "name": "Kth Smallest Prime Fraction",
+    "name": "K-th Smallest Prime Fraction",
     "slug": "k-th-smallest-prime-fraction",
     "writeup": false
   },
   "79": {
     "Tags": null,
-    "date": 1712215111.0,
+    "date": 1712196555,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/word_search_79.rs"
     },
@@ -2420,7 +2723,8 @@
   },
   "791": {
     "Tags": null,
-    "date": 1713075042.0,
+    "date": 1710190137,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/custom_sort_string_791.rs"
     },
@@ -2430,27 +2734,32 @@
   },
   "792": {
     "Tags": null,
-    "date": 1741145843.0,
+    "date": 1741145733,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/number_of_matching_subsequences_792.rs"
     },
-    "name": "Number Of Matching Subsequences",
+    "name": "Number of Matching Subsequences",
     "slug": "number-of-matching-subsequences",
     "writeup": false
   },
   "80": {
     "Tags": null,
-    "date": 1740858072.0,
+    "date": 1740806173,
+    "date_source": "api",
     "languages": {
       "Python": "./python/remove_duplicates_from_sorted_array_ii_80.py"
     },
-    "name": "Remove Duplicates From Sorted Array Ii",
+    "name": "Remove Duplicates from Sorted Array II",
     "slug": "remove-duplicates-from-sorted-array-ii",
     "writeup": false
   },
   "827": {
-    "Tags": null,
+    "Tags": [
+      "Revisit"
+    ],
     "date": 1738383436.0,
+    "date_source": "git",
     "languages": {
       "Python": "./python/making_a_large_island_827.py"
     },
@@ -2460,17 +2769,19 @@
   },
   "83": {
     "Tags": null,
-    "date": 1738563823.0,
+    "date": 1738616137,
+    "date_source": "api",
     "languages": {
       "Python": "./python/remove_duplicates_from_sorted_list_83.py"
     },
-    "name": "Remove Duplicates From Sorted List",
+    "name": "Remove Duplicates from Sorted List",
     "slug": "remove-duplicates-from-sorted-list",
     "writeup": false
   },
   "85": {
     "Tags": null,
-    "date": 1713048590.0,
+    "date": 1713048076,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/maximal_rectangle_85.rs"
     },
@@ -2480,7 +2791,8 @@
   },
   "861": {
     "Tags": null,
-    "date": 1715566514.0,
+    "date": 1715564968,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/score_after_flipping_matrix_861.rs"
     },
@@ -2489,8 +2801,11 @@
     "writeup": false
   },
   "868": {
-    "Tags": null,
-    "date": 1673906820.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1649136608,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/868.binary-gap.java"
     },
@@ -2499,18 +2814,22 @@
     "writeup": false
   },
   "873": {
-    "Tags": null,
-    "date": 1740701398.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1740700390,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/length_of_longest_fibonacci_subsequence_873.rs"
     },
-    "name": "Length Of Longest Fibonacci Subsequence",
+    "name": "Length of Longest Fibonacci Subsequence",
     "slug": "length-of-longest-fibonacci-subsequence",
     "writeup": false
   },
   "88": {
     "Tags": null,
-    "date": 1735351469.0,
+    "date": 1735351431,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/88.merge_sorted_array.cpp",
       "Python": "./python/merge_sorted_array_88.py",
@@ -2522,27 +2841,30 @@
   },
   "881": {
     "Tags": null,
-    "date": 1714864930.0,
+    "date": 1714864686,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/boats_to_save_people_881.rs"
     },
-    "name": "Boats To Save People",
+    "name": "Boats to Save People",
     "slug": "boats-to-save-people",
     "writeup": false
   },
   "889": {
     "Tags": null,
-    "date": 1740350018.0,
+    "date": 1740349992,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/889.construct_binary_tree_from_preorder_and_postorder_traversal.cpp"
     },
-    "name": "Construct_Binary_Tree_From_Preorder_And_Postorder_Traversal",
+    "name": "Construct Binary Tree from Preorder and Postorder Traversal",
     "slug": "construct-binary-tree-from-preorder-and-postorder-traversal",
     "writeup": false
   },
   "9": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655181208,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/9.palindrome-number.java",
       "Ruby": "./Ruby/9.palindrome-number.rb",
@@ -2554,18 +2876,20 @@
   },
   "914": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655798482,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/914.x-of-a-kind-in-a-deck-of-cards.java",
       "Rust": "./rust/src/x_of_a_kind_in_a_deck_of_cards_914.rs"
     },
-    "name": "X Of A Kind In A Deck Of Cards",
+    "name": "X of a Kind in a Deck of Cards",
     "slug": "x-of-a-kind-in-a-deck-of-cards",
     "writeup": false
   },
   "916": {
     "Tags": null,
-    "date": 1736478364.0,
+    "date": 1736477562,
+    "date_source": "api",
     "languages": {
       "Python": "./python/word_subsets_916.py",
       "Rust": "./rust/src/word_subsets_916.rs"
@@ -2577,87 +2901,98 @@
   },
   "926": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1673986805,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/flip_string_to_monotone_increasing_926.rs"
     },
-    "name": "Flip String To Monotone Increasing",
+    "name": "Flip String to Monotone Increasing",
     "slug": "flip-string-to-monotone-increasing",
     "writeup": false
   },
   "937": {
     "Tags": null,
-    "date": 1741662482.0,
+    "date": 1741661788,
+    "date_source": "api",
     "languages": {
       "Python": "./python/reorder_data_in_log_files_937.py"
     },
-    "name": "Reorder Data In Log Files",
+    "name": "Reorder Data in Log Files",
     "slug": "reorder-data-in-log-files",
     "writeup": false
   },
   "938": {
     "Tags": null,
-    "date": 1705975269.0,
+    "date": 1704753966,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/range_sum_of_bst_938.rs"
     },
-    "name": "Range Sum Of Bst",
+    "name": "Range Sum of BST",
     "slug": "range-sum-of-bst",
     "writeup": false
   },
   "945": {
     "Tags": null,
-    "date": 1718383245.0,
+    "date": 1718383178,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/minimum_increment_to_make_array_unique_945.rs"
     },
-    "name": "Minimum Increment To Make Array Unique",
+    "name": "Minimum Increment to Make Array Unique",
     "slug": "minimum-increment-to-make-array-unique",
     "writeup": false
   },
   "961": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654394365,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/961.n-repeated-element-in-size-2-n-array.java"
     },
-    "name": "N Repeated Element In Size 2 N Array",
+    "name": "N-Repeated Element in Size 2N Array",
     "slug": "n-repeated-element-in-size-2n-array",
     "writeup": false
   },
   "963": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1655085804.0,
+    "date_source": "git",
     "languages": {
       "Java": "./Java/963.minimum-area-rectangle-II.java"
     },
-    "name": "Minimum Area Rectangle Ii",
+    "name": "Minimum Area Rectangle II",
     "slug": "minimum-area-rectangle-ii",
     "writeup": false
   },
   "974": {
     "Tags": null,
-    "date": 1704750262.0,
+    "date": 1674098744,
+    "date_source": "api",
     "languages": {
       "Rust": "./rust/src/subarray_sums_divisible_by_k_974.rs"
     },
-    "name": "Subarray Sums Divisible By K",
+    "name": "Subarray Sums Divisible by K",
     "slug": "subarray-sums-divisible-by-k",
     "writeup": false
   },
   "981": {
     "Tags": null,
-    "date": 1673906820.0,
+    "date": 1654464572,
+    "date_source": "api",
     "languages": {
       "Java": "./Java/981.time-based-key-value-store.java"
     },
-    "name": "Time Based Key Value Store",
+    "name": "Time Based Key-Value Store",
     "slug": "time-based-key-value-store",
     "writeup": false
   },
   "983": {
-    "Tags": null,
-    "date": 1735956214.0,
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1735954319,
+    "date_source": "api",
     "languages": {
       "Python": "./python/minimum_cost_for_tickets_983.py"
     },

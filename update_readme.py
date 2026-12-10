@@ -25,7 +25,6 @@ sys.path.insert(0, REPO_ROOT)
 sys.path.append(os.path.join(REPO_ROOT, "readme"))
 
 from readme.api_testing import (
-    fetch_first_solve_date,
     fetch_problem_info,
     fetch_user_info,
 )
@@ -44,10 +43,8 @@ else:
 
 leetcode_api_key = os.getenv("LEETCODE_API_KEY")
 
-use_json: bool = True
 revisit_count: int = 0
-do_extra_git_searches: bool = False
-scan_todo: bool = False
+scan_todo: bool = True
 
 ProblemEntry = dict[str, str | dict[str, str] | float | bool | list[str] | None]
 
@@ -65,41 +62,19 @@ else:
     print(f"Warning: {filtered_probs_path} not found; validations will be skipped.")
 
 # --- 2) Load existing problem_entries & user_rankings ---
-if use_json:
-    problems_ser: str = "assets/problems.json"
-    ranking_ser: str = "assets/rankings.json"
-    points_ser: str = "assets/points.json"
-    if os.path.exists(problems_ser):
-        with open(problems_ser, "r") as f:
-            problem_entries = json.load(f)
-            print("Loaded problem entries, length: ", len(problem_entries))
-    else:
-        problem_entries = {}
-        do_extra_git_searches = True
-    if os.path.exists(ranking_ser):
-        with open(ranking_ser, "r") as f:
-            user_rankings = json.load(f)
-    else:
-        user_rankings = []
-    if os.path.exists(points_ser):
-        with open(points_ser, "r") as f:
-            user_points = json.load(f)
-    else:
-        user_points = []
-else:
-    problems_ser: str = "assets/problems.pkl"
-    ranking_ser: str = "assets/rankings.pkl"
-    if os.path.exists(problems_ser):
-        with open(problems_ser, "rb") as f:
-            problem_entries = pickle.load(f)
-    else:
-        problem_entries = {}
-        do_extra_git_searches = True
-    if os.path.exists(ranking_ser):
-        with open(ranking_ser, "rb") as f:
-            user_rankings = pickle.load(f)
-    else:
-        user_rankings = []
+problems_ser: str = "assets/problems.json"
+ranking_ser: str = "assets/rankings.json"
+points_ser: str = "assets/points.json"
+if os.path.exists(problems_ser):
+    with open(problems_ser, "r") as f:
+        problem_entries = json.load(f)
+        print("Loaded problem entries, length: ", len(problem_entries))
+if os.path.exists(ranking_ser):
+    with open(ranking_ser, "r") as f:
+        user_rankings = json.load(f)
+if os.path.exists(points_ser):
+    with open(points_ser, "r") as f:
+        user_points = json.load(f)
 
 repo_path: str = REPO_ROOT
 repo = git.Repo(repo_path)
@@ -149,37 +124,47 @@ with Progress(
     # Define a wrapper for processing a single file.
     # Note: Modify parse_solution_file to work independently and return results.
     def process_file(file_path: str):
-        # Each call returns a tuple: (dict of new problem entries, revisit_count for this file)
-        return parse_solution_file(file_path, {}, do_extra_git_searches, scan_todo, repo_path)
+        return parse_solution_file(file_path, repo_path, scan_todo)
 
     results = []
     with concurrent.futures.ThreadPoolExecutor() as executor:
         futures = {executor.submit(process_file, fp): fp for fp in file_paths}
         for future in concurrent.futures.as_completed(futures):
             try:
-                new_entries, new_revisit = future.result()
-                results.append((new_entries, new_revisit))
+                results.append(future.result())
             except Exception as e:
                 progress.log(f"Error processing {futures[future]}: {e}")
             progress.advance(parse_subtask)
-    # Merge all results into the main dictionary
-    for new_entries, new_revisit in results:
+
+    # Tags and git dates are recomputed from the files every run; API dates are kept
+    for entry in problem_entries.values():
+        entry["Tags"] = None
+        if entry.get("date_source") != "api":
+            entry["date"] = None
+            entry["date_source"] = None
+
+    for new_entries in results:
         for pid, new in new_entries.items():
             old = problem_entries.get(pid)
             if old is None:
                 problem_entries[pid] = new
                 continue
             old["languages"].update(new["languages"])
-            if new.get("writeup"):
+            if new["writeup"]:
                 old["writeup"] = True
-                old["writeup_path"] = new.get("writeup_path")
+                old["writeup_path"] = new["writeup_path"]
             if not old.get("name"):
                 old["name"] = new["name"]
-            if not old.get("date") or old["date"] == float("inf"):
-                old["date"] = new["date"]
-            elif new["date"] is not None and new["date"] < old["date"]:
-                old["date"] = new["date"]
-        revisit_count += new_revisit
+            if new["Tags"]:
+                old["Tags"] = sorted(set(old["Tags"] or []) | set(new["Tags"]))
+            if new["date"] is not None and old.get("date_source") != "api":
+                if old["date"] is None or new["date"] < old["date"]:
+                    old["date"] = new["date"]
+                    old["date_source"] = "git"
+
+    # Thread completion order is random; keep the output stable
+    for entry in problem_entries.values():
+        entry["languages"] = dict(sorted(entry["languages"].items()))
     progress.update(parse_task, completed=1)
 
     # --- 4) Optionally fetch user ranking ---
@@ -204,22 +189,14 @@ with Progress(
             })
     progress.update(user_task, completed=1)
 
-    # --- 5) Attach slug & fetch solve dates if needed ---
+    # --- 5) Attach slug/title, then replace git dates with API dates ---
     total_entries = len(problem_entries)
     progress.update(dates_subtask, total=total_entries)
     for prob_id, entry in problem_entries.items():
         # Make sure ID is in filtered_probs (i.e. has a slug)
         if prob_id in filtered_probs:
             entry["slug"] = filtered_probs[prob_id]["question__title_slug"]
-            # If date missing or equals float('inf'), attempt fetch
-            if not entry.get("date") or entry["date"] == float("inf"):
-                slug = entry["slug"]
-                solve_date = fetch_first_solve_date(username, slug)
-                if solve_date:
-                    entry["date"] = solve_date.timestamp()
-                    progress.log(f"Fetched official solve date for {prob_id} (slug={slug})")
-                else:
-                    progress.log(f"No official solve date for {prob_id} (slug={slug})")
+            entry["name"] = filtered_probs[prob_id]["question__title"]
         else:
             progress.log(f"[WARNING] Problem ID {prob_id} not found in filtered_probs.pkl")
         progress.advance(dates_subtask)
@@ -251,7 +228,7 @@ with Progress(
             language_counts[lang] = language_counts.get(lang, 0) + 1
 
     mermaid_chart = "```mermaid\npie title Problems Solved by Language\n"
-    for lang, count in language_counts.items():
+    for lang, count in sorted(language_counts.items()):
         mermaid_chart += f'    "{lang}": {count}\n'
     mermaid_chart += "```\n"
     # progress.log(mermaid_chart)
@@ -272,20 +249,11 @@ with Progress(
     assets_dir = os.path.dirname(problems_ser)
     os.makedirs(assets_dir, exist_ok=True)
 
-    if use_json:
-        with open(problems_ser, "w") as f:
-            json.dump(obj=problem_entries, fp=f, indent=2, sort_keys=True)
-        with open(ranking_ser, "w") as f:
-            json.dump(obj=user_rankings, fp=f, indent=2, sort_keys=True)
-        with open(points_ser, "w") as f:
-            json.dump(obj=user_points, fp=f, indent=2, sort_keys=True)
-
-    else:
-        with open(problems_ser, "wb") as f:
-            pickle.dump(problem_entries, f)
-        with open(ranking_ser, "wb") as f:
-            pickle.dump(user_rankings, f)
-        with open(points_ser, "wb") as f:
-            pickle.dump(user_points, f)
+    with open(problems_ser, "w") as f:
+        json.dump(obj=problem_entries, fp=f, indent=2, sort_keys=True)
+    with open(ranking_ser, "w") as f:
+        json.dump(obj=user_rankings, fp=f, indent=2, sort_keys=True)
+    with open(points_ser, "w") as f:
+        json.dump(obj=user_points, fp=f, indent=2, sort_keys=True)
     progress.update(write_task, completed=1)
 
