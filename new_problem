@@ -28,9 +28,9 @@ solved: dict = json.load(open("assets/problems.json", "r"))
 # todo: make simple script such that given problem number/ desired language it will create and or open the file in the correct directory, with the right name
 from readme.parser import Language, FileConfig, SUPPORTED_FILES
 
-def format_filename(problem_name: str, problem_number: int, file_config: FileConfig) -> str:
+def format_filename(slug: str, problem_number: int, file_config: FileConfig) -> str:
     """Format filename according to language conventions"""
-    clean_name = problem_name.lower().replace(" ", "_")
+    clean_name = slug.replace("-", "_")
     
     match file_config.parse_format:
         case "underscore":
@@ -86,7 +86,7 @@ def create_problem(problem_number: int, language: Language) -> Optional[str]:
             return None
             
         problem_info = api_problems[str(problem_number)]
-        problem_name = problem_info["question__title"]
+        slug = problem_info["question__title_slug"]
         
         # Get file config for the language
         file_config = next(
@@ -102,7 +102,7 @@ def create_problem(problem_number: int, language: Language) -> Optional[str]:
         os.makedirs(directory, exist_ok=True)
         
         # Generate filename and full path
-        filename = format_filename(problem_name, problem_number, file_config)
+        filename = format_filename(slug, problem_number, file_config)
         file_path = os.path.join(directory, filename)
         
         # Create file with template
