@@ -47,7 +47,7 @@ pie title Problems Solved by Language
 ```mermaid
 pie title Problems Solved by Language
     "C": 6
-    "CPP": 15
+    "CPP": 16
     "Elixir": 1
     "Java": 25
     "JavaScript": 2
@@ -151,6 +151,7 @@ pie title Problems Solved by Language
 | 514 | Freedom Trail | [Python](./python/freedom_trail_514.py),  | April 28, 2024 | No |
 | 515 | Find Largest Value in Each Tree Row | [Python](./python/find_largest_value_in_each_tree_row_515.py), [Rust](./rust/src/find_largest_value_in_each_tree_row_515.rs),  | December 25, 2024 | No |
 | 535 | Encode and Decode TinyURL | [Python](./python/encode_and_decode_tinyurl_535.py),  | February 02, 2025 | No |
+| 606 | Construct String from Binary Tree | [CPP](./C/606.construct_string_from_binary_tree.cpp),  | December 11, 2026 | No |
 | 623 | Add One Row to Tree | [Rust](./rust/src/add_one_row_to_tree_623.rs),  | April 16, 2024 | No |
 | 645 | Set Mismatch | [Rust](./rust/src/set_mismatch_645.rs),  | January 21, 2024 | No |
 | 647 | Palindromic Substrings | [Rust](./rust/src/palindromic_strings_647.rs),  | February 10, 2024 | No |
