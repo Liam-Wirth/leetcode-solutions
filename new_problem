@@ -25,7 +25,6 @@ problem_id_number: {
 
 api_problems: dict = pickle.load(open("assets/filtered_probs.pkl", "rb"))
 solved: dict = json.load(open("assets/problems.json", "r"))
-# todo: make simple script such that given problem number/ desired language it will create and or open the file in the correct directory, with the right name
 from readme.parser import Language, FileConfig, SUPPORTED_FILES
 
 def format_filename(slug: str, problem_number: int, file_config: FileConfig) -> str:
@@ -71,8 +70,14 @@ def get_template_content(language: Language) -> str:
             return "class Solution:\n"
         case Language.JAVA:
             return "class Solution {\n    public void solve() {\n        \n    }\n}"
+        case Language.CPP:
+            return "#include <iostream>\n#include <string>\n#using namespace std\n\n"
         case _:
             return ""
+
+#include <iostream>
+#include <stack>
+#include <string>
 
 def create_problem(problem_number: int, language: Language) -> Optional[str]:
     """

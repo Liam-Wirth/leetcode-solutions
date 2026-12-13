@@ -2527,6 +2527,17 @@
     "slug": "zigzag-conversion",
     "writeup": false
   },
+  "606": {
+    "Tags": null,
+    "date": 1797018984.136026,
+    "date_source": "git",
+    "languages": {
+      "CPP": "./C/606.construct_string_from_binary_tree.cpp"
+    },
+    "name": "Construct String from Binary Tree",
+    "slug": "construct-string-from-binary-tree",
+    "writeup": false
+  },
   "623": {
     "Tags": null,
     "date": 1713310527,
