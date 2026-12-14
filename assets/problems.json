@@ -2529,10 +2529,12 @@
   },
   "606": {
     "Tags": null,
-    "date": 1797018984.136026,
+    "date": 1797202666.0,
     "date_source": "git",
     "languages": {
-      "CPP": "./C/606.construct_string_from_binary_tree.cpp"
+      "CPP": "./C/606.construct_string_from_binary_tree.cpp",
+      "Java": "./Java/606.construct_string_from_binary_tree.java",
+      "Python": "./python/construct_string_from_binary_tree_606.py"
     },
     "name": "Construct String from Binary Tree",
     "slug": "construct-string-from-binary-tree",
@@ -2660,6 +2662,17 @@
     },
     "name": "Find Pivot Index",
     "slug": "find-pivot-index",
+    "writeup": false
+  },
+  "742": {
+    "Tags": null,
+    "date": 1797212319.827136,
+    "date_source": "git",
+    "languages": {
+      "CPP": "./C/742.closest_leaf_in_a_binary_tree.cpp"
+    },
+    "name": "Closest Leaf in a Binary Tree",
+    "slug": "closest-leaf-in-a-binary-tree",
     "writeup": false
   },
   "75": {

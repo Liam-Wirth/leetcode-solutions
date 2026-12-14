@@ -47,11 +47,11 @@ pie title Problems Solved by Language
 ```mermaid
 pie title Problems Solved by Language
     "C": 6
-    "CPP": 16
+    "CPP": 17
     "Elixir": 1
-    "Java": 25
+    "Java": 26
     "JavaScript": 2
-    "Python": 111
+    "Python": 112
     "Racket": 1
     "Ruby": 13
     "Rust": 157
@@ -151,7 +151,7 @@ pie title Problems Solved by Language
 | 514 | Freedom Trail | [Python](./python/freedom_trail_514.py),  | April 28, 2024 | No |
 | 515 | Find Largest Value in Each Tree Row | [Python](./python/find_largest_value_in_each_tree_row_515.py), [Rust](./rust/src/find_largest_value_in_each_tree_row_515.rs),  | December 25, 2024 | No |
 | 535 | Encode and Decode TinyURL | [Python](./python/encode_and_decode_tinyurl_535.py),  | February 02, 2025 | No |
-| 606 | Construct String from Binary Tree | [CPP](./C/606.construct_string_from_binary_tree.cpp),  | December 11, 2026 | No |
+| 606 | Construct String from Binary Tree | [CPP](./C/606.construct_string_from_binary_tree.cpp), [Java](./Java/606.construct_string_from_binary_tree.java), [Python](./python/construct_string_from_binary_tree_606.py),  | December 13, 2026 | No |
 | 623 | Add One Row to Tree | [Rust](./rust/src/add_one_row_to_tree_623.rs),  | April 16, 2024 | No |
 | 645 | Set Mismatch | [Rust](./rust/src/set_mismatch_645.rs),  | January 21, 2024 | No |
 | 647 | Palindromic Substrings | [Rust](./rust/src/palindromic_strings_647.rs),  | February 10, 2024 | No |
@@ -160,6 +160,7 @@ pie title Problems Solved by Language
 | 709 | To Lower Case | [Python](./python/to_lower_case_709.py), [Rust](./rust/src/to_lower_case_709.rs),  | January 08, 2025 | No |
 | 722 | Remove Comments | [Java](./Java/722.remove-comments.java),  | June 05, 2022 | No |
 | 724 | Find Pivot Index | [Rust](./rust/src/find_pivot_index_724.rs),  | January 12, 2023 | No |
+| 742 | Closest Leaf in a Binary Tree | [CPP](./C/742.closest_leaf_in_a_binary_tree.cpp),  | December 13, 2026 | No |
 | 752 | Open the Lock | [Rust](./rust/src/open_the_lock_752.rs),  | April 22, 2024 | No |
 | 767 | Reorganize String | [Python](./python/reorganize_string_767.py),  | March 09, 2025 | No |
 | 786 | K-th Smallest Prime Fraction | [Rust](./rust/src/kth_smallest_prime_fraction_786.rs),  | May 09, 2024 | No |
