@@ -2529,13 +2529,8 @@
   },
   "606": {
     "Tags": null,
-<<<<<<< HEAD
-    "date": 1797202666.0,
-    "date_source": "git",
-=======
     "date": 1797024351,
     "date_source": "api",
->>>>>>> 241d8da (yayayayay)
     "languages": {
       "CPP": "./C/606.construct_string_from_binary_tree.cpp",
       "Java": "./Java/606.construct_string_from_binary_tree.java",
@@ -2671,8 +2666,8 @@
   },
   "742": {
     "Tags": null,
-    "date": 1797212319.827136,
-    "date_source": "git",
+    "date": 1797207293,
+    "date_source": "api",
     "languages": {
       "CPP": "./C/742.closest_leaf_in_a_binary_tree.cpp"
     },
