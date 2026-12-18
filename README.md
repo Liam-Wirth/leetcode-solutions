@@ -70,6 +70,7 @@ pie title Problems Solved by Language
 | 5 | Longest Palindromic Substring | [Rust](./rust/src/longest_palindromic_substring_5.rs),  | March 04, 2025 | No |
 | 6 | Zigzag Conversion | [Python](./python/zigzag_conversion_6.py), [Rust](./rust/src/zigzag_conversion_6.rs),  | March 01, 2025 | No |
 | 7 | Reverse Integer | [Rust](./rust/src/reverse_integer_7.rs),  | March 07, 2025 | No |
+| 8 | String to Integer (atoi) | [CPP](./C/8.string_to_integer_atoi.cpp),  | December 18, 2026 | No |
 | 9 | Palindrome Number | [Java](./Java/9.palindrome-number.java), [Ruby](./Ruby/9.palindrome-number.rb), [Rust](./rust/src/palindrome_number_9.rs),  | June 13, 2022 | No |
 | 12 | Integer to Roman | [Rust](./rust/src/integer_to_roman_12.rs),  | January 11, 2023 | [Yes](assets/writeups/12.md)|
 | 13 | Roman to Integer | [Ruby](./Ruby/13.roman-to-integer.rb), [Rust](./rust/src/roman_to_integer_13.rs),  | June 13, 2022 | No |
