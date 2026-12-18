@@ -2529,8 +2529,13 @@
   },
   "606": {
     "Tags": null,
+<<<<<<< HEAD
     "date": 1797202666.0,
     "date_source": "git",
+=======
+    "date": 1797024351,
+    "date_source": "api",
+>>>>>>> 241d8da (yayayayay)
     "languages": {
       "CPP": "./C/606.construct_string_from_binary_tree.cpp",
       "Java": "./Java/606.construct_string_from_binary_tree.java",
@@ -2765,6 +2770,17 @@
     },
     "name": "Number of Matching Subsequences",
     "slug": "number-of-matching-subsequences",
+    "writeup": false
+  },
+  "8": {
+    "Tags": null,
+    "date": 1797634341,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/8.string_to_integer_atoi.cpp"
+    },
+    "name": "String to Integer (atoi)",
+    "slug": "string-to-integer-atoi",
     "writeup": false
   },
   "80": {
