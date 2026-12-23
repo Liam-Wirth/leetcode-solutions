@@ -29,17 +29,20 @@ def find_cookies() -> dict[str, str]:
     # (browser, cookie file); None lets browser_cookie3 find the file itself
     sources: list[tuple[str, str | None]] = [(name, None) for name in BROWSERS]
     sources += [("firefox", path) for path in glob.glob(FIREFOX_XDG_COOKIES)]
+    skipped: list[str] = []
     for name, path in sources:
+        label = f"{name} ({path})" if path else name
         try:
             jar = getattr(browser_cookie3, name)(cookie_file=path, domain_name="leetcode.com")
         except Exception as e:
-            print(f"{name}: skipped ({e})")
+            skipped.append(f"{label}: {e}")
             continue
         found = {c.name: c.value for c in jar}
         if "LEETCODE_SESSION" in found:
             print(f"Using cookies from {name}")
             return found
-    sys.exit("No logged-in LeetCode session found in any browser.")
+        skipped.append(f"{label}: not logged in to LeetCode")
+    sys.exit("\n".join(["No logged-in LeetCode session found in any browser.", *skipped]))
 
 
 def main() -> None:
