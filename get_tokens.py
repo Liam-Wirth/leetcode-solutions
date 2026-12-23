@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Copy your LeetCode cookies from a logged-in browser into .env."""
+import glob
 import os
 import sys
 
@@ -17,11 +18,20 @@ COOKIES = {
 
 BROWSERS = ["chrome", "firefox", "safari", "brave", "edge", "chromium"]
 
+# Newer Firefox versions on Linux keep profiles here, where browser_cookie3 doesn't look
+FIREFOX_XDG_COOKIES = os.path.join(
+    os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config"),
+    "mozilla/firefox/*/cookies.sqlite",
+)
+
 
 def find_cookies() -> dict[str, str]:
-    for name in BROWSERS:
+    # (browser, cookie file); None lets browser_cookie3 find the file itself
+    sources: list[tuple[str, str | None]] = [(name, None) for name in BROWSERS]
+    sources += [("firefox", path) for path in glob.glob(FIREFOX_XDG_COOKIES)]
+    for name, path in sources:
         try:
-            jar = getattr(browser_cookie3, name)(domain_name="leetcode.com")
+            jar = getattr(browser_cookie3, name)(cookie_file=path, domain_name="leetcode.com")
         except Exception as e:
             print(f"{name}: skipped ({e})")
             continue
