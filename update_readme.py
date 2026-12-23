@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 import subprocess
-from typing import Union, Optional, Dict, Any, List
+from typing import Union, List
 import os
 import pickle
-from dotenv.main import load_dotenv
 import json
 import datetime
 import dotenv
@@ -25,14 +24,16 @@ sys.path.insert(0, REPO_ROOT)
 sys.path.append(os.path.join(REPO_ROOT, "readme"))
 
 from readme.api_testing import (
-    fetch_problem_info,
     fetch_user_info,
 )
 from readme.utils import create_markdown_table
 from readme.parser import parse_solution_file
 from readme.update_dates import update_dates
+from readme.problem_list import refresh_problem_list
 
 FORCE_UPDATE_DATE = False
+# Pass --refresh-problems to re-download the LeetCode problem list even if nothing is missing from it
+FORCE_REFRESH_PROBLEMS = "--refresh-problems" in sys.argv
 
 good = dotenv.load_dotenv()  # Load environment variables from .env
 if not good:
@@ -111,7 +112,7 @@ with Progress(
     # --- 3) Parse each solution file concurrently ---
     # First, gather all file paths
     file_paths = []
-    SKIP_DIRS = {".git", ".venv", "venv", "node_modules", "target", "__pycache__", ".idea", ".vscode"}
+    SKIP_DIRS = {".git", ".claude", ".venv", "venv", "node_modules", "target", "__pycache__", ".idea", ".vscode"}
     for root, dirs, files in os.walk("."):
         dirs[:] = [d for d in dirs if d not in SKIP_DIRS]
         for file in files:
@@ -136,9 +137,12 @@ with Progress(
                 progress.log(f"Error processing {futures[future]}: {e}")
             progress.advance(parse_subtask)
 
-    # Tags and git dates are recomputed from the files every run; API dates are kept
+    # Tags, file paths and git dates are recomputed from the files every run; API dates are kept
     for entry in problem_entries.values():
         entry["Tags"] = None
+        entry["languages"] = {}
+        entry["writeup"] = False
+        entry.pop("writeup_path", None)
         if entry.get("date_source") != "api":
             entry["date"] = None
             entry["date_source"] = None
@@ -161,6 +165,11 @@ with Progress(
                 if old["date"] is None or new["date"] < old["date"]:
                     old["date"] = new["date"]
                     old["date_source"] = "git"
+
+    # Drop problems whose solution files were all deleted
+    for pid in [pid for pid, e in problem_entries.items() if not e["languages"] and not e["writeup"]]:
+        progress.log(f"Removing problem {pid}: no solution files left")
+        del problem_entries[pid]
 
     # Thread completion order is random; keep the output stable
     for entry in problem_entries.values():
@@ -190,6 +199,15 @@ with Progress(
     progress.update(user_task, completed=1)
 
     # --- 5) Attach slug/title, then replace git dates with API dates ---
+    missing: list[str] = [pid for pid in problem_entries if pid not in filtered_probs]
+    if missing or FORCE_REFRESH_PROBLEMS:
+        reason = f"{len(missing)} problem(s) not in it" if missing else "--refresh-problems"
+        progress.update(dates_task, description=f"[yellow]Refreshing problem list ({reason})...")
+        try:
+            filtered_probs = refresh_problem_list()
+        except Exception as e:
+            progress.log(f"[WARNING] Couldn't refresh the problem list, using the cached one: {e}")
+        progress.update(dates_task, description="[yellow]Processing dates...")
     total_entries = len(problem_entries)
     progress.update(dates_subtask, total=total_entries)
     for prob_id, entry in problem_entries.items():

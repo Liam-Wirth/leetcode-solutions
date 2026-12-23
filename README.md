@@ -47,7 +47,7 @@ pie title Problems Solved by Language
 ```mermaid
 pie title Problems Solved by Language
     "C": 6
-    "CPP": 18
+    "CPP": 21
     "Elixir": 1
     "Java": 26
     "JavaScript": 2
@@ -138,7 +138,7 @@ pie title Problems Solved by Language
 | 349 | Intersection of Two Arrays | [Rust](./rust/src/intersection_of_two_arrays_349.rs),  | March 09, 2024 | No |
 | 367 | Valid Perfect Square | [Ruby](./Ruby/367.valid-perfect-square.rb),  | June 14, 2022 | No |
 | 371 | Sum of Two Integers | [C](./C/371.sum-of-two-integers.c),  | December 19, 2024 | No |
-| 380 | Insert Delete GetRandom O(1) | [Rust](./rust/src/insert_delete_get_random_380.rs),  | January 16, 2024 | No |
+| 380 | Insert Delete GetRandom O(1) | [Rust](./rust/src/insert_delete_get_random_380.rs),  | January 17, 2024 | No |
 | 387 | First Unique Character in a String | [Python](./python/first_unique_character_in_a_string_387.py), [Rust](./rust/src/first_unique_character_in_a_string_387.rs),  | February 04, 2024 | No |
 | 389 | Find the Difference | [Rust](./rust/src/find_the_difference_389.rs),  | April 04, 2024 | No |
 | 392 | Is Subsequence | [Rust](./rust/src/is_subsequence_392.rs),  | March 04, 2025 | No |
@@ -158,6 +158,7 @@ pie title Problems Solved by Language
 | 647 | Palindromic Substrings | [Rust](./rust/src/palindromic_strings_647.rs),  | February 10, 2024 | No |
 | 678 | Valid Parenthesis String | [Rust](./rust/src/valid_parenthesis_string_678.rs),  | April 07, 2024 | No |
 | 680 | Valid Palindrome II | [Java](./Java/680.valid-palindrome-II.java),  | April 04, 2022 | No |
+| 700 | Search in a Binary Search Tree | [CPP](./C/700.search_in_a_binary_search_tree.cpp),  | December 22, 2026 | No |
 | 709 | To Lower Case | [Python](./python/to_lower_case_709.py), [Rust](./rust/src/to_lower_case_709.rs),  | January 08, 2025 | No |
 | 722 | Remove Comments | [Java](./Java/722.remove-comments.java),  | June 05, 2022 | No |
 | 724 | Find Pivot Index | [Rust](./rust/src/find_pivot_index_724.rs),  | January 12, 2023 | No |
@@ -231,7 +232,7 @@ pie title Problems Solved by Language
 | 1757 | Recyclable and Low Fat Products | [SQL](./sql/recyclable_and_low_fat_products_1757.sql),  | January 07, 2025 | No |
 | 1768 | Merge Strings Alternately | [Rust](./rust/src/merge_strings_alternately_1768.rs),  | April 01, 2024 | No |
 | 1780 | Check if Number is a Sum of Powers of Three | [Python](./python/check_if_number_is_a_sum_of_powers_of_three_1780.py),  | March 03, 2025 | No |
-| 1800 | Maximum Ascending Subarray Sum | [Python](./python/maximum_ascending_subarray_sum_1800.py), [Rust](./rust/src/maximum_ascending_subarray_sum_1800.rs),  | February 03, 2025 | No |
+| 1800 | Maximum Ascending Subarray Sum | [Python](./python/maximum_ascending_subarray_sum_1800.py), [Rust](./rust/src/maximum_ascending_subarray_sum_1800.rs),  | February 04, 2025 | No |
 | 1822 | Sign of the Product of an Array | [Rust](./rust/src/sign_of_the_product_of_an_array_1822.rs),  | July 26, 2022 | No |
 | 1823 | Find the Winner of the Circular Game | [Python](./python/find_the_winner_of_the_circular_game_1823.py), [Rust](./rust/src/find_the_winner_of_the_circular_game_1823.rs),  | July 08, 2024 | No |
 | 1827 | Minimum Operations to Make the Array Increasing | [Rust](./rust/src/minimum_operations_to_make_the_array_increasing_1827.rs),  | June 14, 2024 | No |
@@ -249,6 +250,7 @@ pie title Problems Solved by Language
 | 2011 | Final Value of Variable After Performing Operations | [Python](./python/final_value_of_variable_after_performing_operations_2011.py), [Rust](./rust/src/final_value_of_variable_after_performing_operations_2011.rs),  | December 25, 2024 | No |
 | 2017 | Grid Game | [Rust](./rust/src/grid_game_2017.rs),  | January 20, 2025 | No |
 | 2058 | Find the Minimum and Maximum Number of Nodes Between Critical Points | [Python](./python/find_minimum_and_maximum_number_of_nodes_between_critical_points_2058.py),  | July 05, 2024 | No |
+| 2062 | Count Vowel Substrings of a String | [CPP](./C/2062.count_vowel_substrings_of_a_string.cpp),  | December 22, 2026 | No |
 | 2108 | Find First Palindromic String in the Array | [Rust](./rust/src/find_first_palindromic_string_in_the_array_2108.rs),  | February 12, 2024 | No |
 | 2114 | Maximum Number of Words Found in Sentences | [Ruby](./Ruby/2114.maximum-number-of-words-found-in-sentences.rb),  | July 01, 2022 | No |
 | 2115 | Find All Possible Recipes from Given Supplies | [Python](./python/find_all_possible_recipes_from_given_supplies_2115.py),  | March 21, 2025 | No |
@@ -259,7 +261,7 @@ pie title Problems Solved by Language
 | 2185 | Counting Words With a Given Prefix | [Python](./python/counting_words_with_a_given_prefix_2185.py), [Racket](./racket/counting_words_with_a_given_prefix_2185.rkt), [Rust](./rust/src/counting_words_with_a_given_prefix_2185.rs),  | January 08, 2025 | No |
 | 2202 | Maximize the Topmost Element After K Moves | [Ruby](./Ruby/2202.maximize-the-topmost-element-after-k-moves.rb),  | June 11, 2022 | No |
 | 2206 | Divide Array Into Equal Pairs | [Python](./python/divide_array_into_equal_pairs_2206.py),  | March 16, 2025 | No |
-| 2222 | Number of Ways to Select Buildings | [Python](./python/number_of_ways_to_select_buildings_2222.py),  | March 06, 2025 | No |
+| 2222 | Number of Ways to Select Buildings | [Python](./python/number_of_ways_to_select_buildings_2222.py),  | March 07, 2025 | No |
 | 2235 | Add Two Integers | [C](./C/2235.add-two-integers.c), [Java](./Java/2235.add-two-integers.java), [Ruby](./Ruby/2235.add-two-integers.rb),  | June 03, 2022 | No |
 | 2236 | Root Equals Sum of Children | [Rust](./rust/src/root_equals_sum_of_children_2236.rs),  | July 07, 2022 | No |
 | 2246 | Longest Path With Different Adjacent Characters | [Rust](./rust/src/longest_path_with_different_adjacent_characters_2246.rs),  | January 12, 2023 | No |
@@ -304,7 +306,7 @@ pie title Problems Solved by Language
 | 2807 | Insert Greatest Common Divisors in Linked List | [Python](./python/insert_greatest_common_divisor_in_linked_list_2807.py),  | January 07, 2025 | No |
 | 2812 | Find the Safest Path in a Grid | [Rust](./rust/src/find_the_safest_path_in_grid_2812.rs),  | May 15, 2024 | No |
 | 2816 | Double a Number Represented as a Linked List | [C](./C/2816.double-a-number-represented-as-a-linked-list.c), [Python](./python/double_a_number_represented_as_a_linked_list_2816.py), [Rust](./rust/src/double_a_number_represented_as_a_linked_list_2816.rs),  | May 06, 2024 | No |
-| 2843 |  Count Symmetric Integers | [Rust](./rust/src/_count_symmetric_integers_2843.rs),  | April 11, 2025 | No |
+| 2843 | Count Symmetric Integers | [Rust](./rust/src/_count_symmetric_integers_2843.rs),  | April 11, 2025 | No |
 | 2870 | Minimum Number of Operations to Make Array Empty | [Rust](./rust/src/min_operations_to_make_arr_empty_2870.rs),  | January 08, 2024 | No |
 | 2894 | Divisible and Non-divisible Sums Difference | [Python](./python/divisible_and_non_divisible_sums_difference_2894.py), [Rust](./rust/src/divisible_and_non_divisible_sums_difference_2894.rs),  | January 08, 2025 | No |
 | 2940 | Find Building Where Alice and Bob Can Meet | [CPP](./C/2940.find-building-where-allice-and-bob-can-meet.cpp), [Python](./python/find_building_where_alice_and_bob_can_meet_2940.py), [Rust](./rust/src/find_building_where_alice_and_bob_can_meet_2940.rs),  | December 21, 2024 | No |
@@ -325,3 +327,4 @@ pie title Problems Solved by Language
 | 3190 | Find Minimum Operations to Make All Elements Divisible by Three | [Python](./python/find_minimum_operations_to_make_all_elements_divisible_by_three_3190.py),  | January 07, 2025 | No |
 | 3191 | Minimum Operations to Make Binary Array Elements Equal to One I | [Python](./python/minimum_operations_to_make_binary_array_elements_equal_to_one_i_3191.py), [Rust](./rust/src/minimum_operations_to_make_binary_array_elements_equal_to_one_i_3191.rs),  | March 19, 2025 | No |
 | 3396 | Minimum Number of Operations to Make Elements in Array Distinct | [Rust](./rust/src/minimum_number_of_operations_to_make_elements_in_array_distinct_3396.rs),  | April 07, 2025 | No |
+| 3545 | Minimum Deletions for At Most K Distinct Characters | [CPP](./C/3545.minimum_deletions_for_at_most_k_distinct_characters.cpp),  | December 22, 2026 | No |
