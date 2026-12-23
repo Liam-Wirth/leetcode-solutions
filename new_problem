@@ -12,6 +12,7 @@ os.chdir(REPO_ROOT)
 sys.path.insert(0, REPO_ROOT)
 
 from readme.parser import Language, get_file_config
+from readme.problem_list import refresh_problem_list
 
 
 """
@@ -85,7 +86,11 @@ def create_problem(problem_number: int, language: Language) -> Optional[str]:
     Returns the created file path if successful.
     """
     try:
-        # Get problem info
+        # Get problem info, refreshing the cached list in case the problem is newer than it
+        global api_problems
+        if str(problem_number) not in api_problems:
+            print(f"Problem {problem_number} not in the cached problem list, refreshing it...")
+            api_problems = refresh_problem_list()
         if str(problem_number) not in api_problems:
             print(f"Problem {problem_number} not found")
             return None

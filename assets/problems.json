@@ -1009,6 +1009,17 @@
     "slug": "reverse-linked-list",
     "writeup": false
   },
+  "2062": {
+    "Tags": null,
+    "date": 1797991643,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/2062.count_vowel_substrings_of_a_string.cpp"
+    },
+    "name": "Count Vowel Substrings of a String",
+    "slug": "count-vowel-substrings-of-a-string",
+    "writeup": false
+  },
   "207": {
     "Tags": null,
     "date": 1737743976,
@@ -1874,7 +1885,7 @@
     "languages": {
       "Rust": "./rust/src/_count_symmetric_integers_2843.rs"
     },
-    "name": " Count Symmetric Integers",
+    "name": "Count Symmetric Integers",
     "slug": "count-symmetric-integers",
     "writeup": false
   },
@@ -2207,6 +2218,17 @@
     },
     "name": "Search Insert Position",
     "slug": "search-insert-position",
+    "writeup": false
+  },
+  "3545": {
+    "Tags": null,
+    "date": 1797981689,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/3545.minimum_deletions_for_at_most_k_distinct_characters.cpp"
+    },
+    "name": "Minimum Deletions for At Most K Distinct Characters",
+    "slug": "minimum-deletions-for-at-most-k-distinct-characters",
     "writeup": false
   },
   "36": {
@@ -2628,6 +2650,17 @@
     },
     "name": "Reverse Integer",
     "slug": "reverse-integer",
+    "writeup": false
+  },
+  "700": {
+    "Tags": null,
+    "date": 1797983656,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/700.search_in_a_binary_search_tree.cpp"
+    },
+    "name": "Search in a Binary Search Tree",
+    "slug": "search-in-a-binary-search-tree",
     "writeup": false
   },
   "709": {
