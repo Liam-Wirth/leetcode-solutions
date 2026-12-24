@@ -1065,6 +1065,17 @@
     "slug": "course-schedule-ii",
     "writeup": false
   },
+  "2104": {
+    "Tags": null,
+    "date": 1798060788,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/2104.sum_of_subarray_ranges.cpp"
+    },
+    "name": "Sum of Subarray Ranges",
+    "slug": "sum-of-subarray-ranges",
+    "writeup": false
+  },
   "2108": {
     "Tags": null,
     "date": 1707787400,
@@ -1257,6 +1268,19 @@
     "slug": "count-prefixes-of-a-given-string",
     "writeup": true,
     "writeup_path": "assets/writeups/2255.md"
+  },
+  "2262": {
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1798065196,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/2262.total_appeal_of_a_string.cpp"
+    },
+    "name": "Total Appeal of A String",
+    "slug": "total-appeal-of-a-string",
+    "writeup": false
   },
   "2270": {
     "Tags": [
