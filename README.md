@@ -47,7 +47,7 @@ pie title Problems Solved by Language
 ```mermaid
 pie title Problems Solved by Language
     "C": 6
-    "CPP": 21
+    "CPP": 23
     "Elixir": 1
     "Java": 26
     "JavaScript": 2
@@ -60,7 +60,7 @@ pie title Problems Solved by Language
 
 ![Ranking Graph](assets/rankings_plot.png)
 
-### Problems Marked "Revisit": 33
+### Problems Marked "Revisit": 34
 | Problem Number | Problem Name | Language | Estimated Solved Date| WriteSolution? |
 |--------------|----------------|---------|-----------------------|----------------|
 | 1 | Two Sum | [CPP](./C/1.two_sum.cpp), [Java](./Java/1.two-sum.java), [Rust](./rust/src/two_sum_1.rs),  | April 04, 2022 | No |
@@ -251,6 +251,7 @@ pie title Problems Solved by Language
 | 2017 | Grid Game | [Rust](./rust/src/grid_game_2017.rs),  | January 20, 2025 | No |
 | 2058 | Find the Minimum and Maximum Number of Nodes Between Critical Points | [Python](./python/find_minimum_and_maximum_number_of_nodes_between_critical_points_2058.py),  | July 05, 2024 | No |
 | 2062 | Count Vowel Substrings of a String | [CPP](./C/2062.count_vowel_substrings_of_a_string.cpp),  | December 22, 2026 | No |
+| 2104 | Sum of Subarray Ranges | [CPP](./C/2104.sum_of_subarray_ranges.cpp),  | December 23, 2026 | No |
 | 2108 | Find First Palindromic String in the Array | [Rust](./rust/src/find_first_palindromic_string_in_the_array_2108.rs),  | February 12, 2024 | No |
 | 2114 | Maximum Number of Words Found in Sentences | [Ruby](./Ruby/2114.maximum-number-of-words-found-in-sentences.rb),  | July 01, 2022 | No |
 | 2115 | Find All Possible Recipes from Given Supplies | [Python](./python/find_all_possible_recipes_from_given_supplies_2115.py),  | March 21, 2025 | No |
@@ -266,6 +267,7 @@ pie title Problems Solved by Language
 | 2236 | Root Equals Sum of Children | [Rust](./rust/src/root_equals_sum_of_children_2236.rs),  | July 07, 2022 | No |
 | 2246 | Longest Path With Different Adjacent Characters | [Rust](./rust/src/longest_path_with_different_adjacent_characters_2246.rs),  | January 12, 2023 | No |
 | 2255 | Count Prefixes of a Given String | [CPP](./C/2255.count_prefixes_of_a_given_string.cpp), [Java](./Java/2255.count_prefixes_of_a_given_string.java), [Python](./python/count_prefixes_of_a_given_string_2255.py), [Ruby](./Ruby/2255.count_prefixes_of_a_given_string.rb), [Rust](./rust/src/count_prefixes_of_a_given_string_2255.rs),  | January 08, 2025 | [Yes](assets/writeups/2255.md)|
+| 2262 | Total Appeal of A String | [CPP](./C/2262.total_appeal_of_a_string.cpp),  | December 23, 2026 | No |
 | 2270 | Number of Ways to Split Array | [Python](./python/number_of_ways_to_split_array_2270.py),  | January 03, 2025 | No |
 | 2331 | Evaluate Boolean Binary Tree | [Rust](./rust/src/evaluate_boolean_binary_tree_2331.rs),  | May 16, 2024 | No |
 | 2349 | Design a Number Container System | [Rust](./rust/src/design_a_number_container_system_2349.rs),  | February 07, 2025 | No |
