@@ -2155,6 +2155,17 @@
     "slug": "find-the-number-of-distinct-colors-among-the-balls",
     "writeup": false
   },
+  "319": {
+    "Tags": null,
+    "date": 1798083852,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/319.bulb_switcher.cpp"
+    },
+    "name": "Bulb Switcher",
+    "slug": "bulb-switcher",
+    "writeup": false
+  },
   "3190": {
     "Tags": null,
     "date": 1736303868,
@@ -2321,6 +2332,18 @@
     },
     "name": "Find the Difference",
     "slug": "find-the-difference",
+    "writeup": false
+  },
+  "3894": {
+    "Tags": null,
+    "date": 1798409907,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/3894.traffic_signal_color.cpp",
+      "Rust": "./rust/src/traffic_signal_color_3894.rs"
+    },
+    "name": "Traffic Signal Color",
+    "slug": "traffic-signal-color",
     "writeup": false
   },
   "392": {

@@ -72,7 +72,7 @@ def get_template_content(language: Language) -> str:
         case Language.JAVA:
             return "class Solution {\n    public void solve() {\n        \n    }\n}"
         case Language.CPP:
-            return "#include <iostream>\n#include <string>\n#using namespace std\n\n"
+            return "#include <bits/stdc++.h>\nusing namespace std;"
         case _:
             return ""
 

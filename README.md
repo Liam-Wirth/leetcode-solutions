@@ -47,14 +47,14 @@ pie title Problems Solved by Language
 ```mermaid
 pie title Problems Solved by Language
     "C": 6
-    "CPP": 23
+    "CPP": 25
     "Elixir": 1
     "Java": 26
     "JavaScript": 2
     "Python": 112
     "Racket": 1
     "Ruby": 13
-    "Rust": 157
+    "Rust": 158
     "SQL": 2
 ```
 
@@ -133,6 +133,7 @@ pie title Problems Solved by Language
 | 287 | Find the Duplicate Number | [Rust](./rust/src/find_the_duplicate_number_287.rs),  | March 23, 2024 | No |
 | 290 | Word Pattern | [Rust](./rust/src/word_pattern_290.rs),  | June 28, 2022 | No |
 | 310 | Minimum Height Trees | [CPP](./C/310.minimum-height-trees.cpp),  | April 23, 2024 | No |
+| 319 | Bulb Switcher | [CPP](./C/319.bulb_switcher.cpp),  | December 23, 2026 | No |
 | 344 | Reverse String | [Rust](./rust/src/reverse_string_344.rs),  | June 01, 2024 | No |
 | 347 | Top K Frequent Elements | [Rust](./rust/src/top_k_frequent_elements_347.rs),  | March 19, 2024 | No |
 | 349 | Intersection of Two Arrays | [Rust](./rust/src/intersection_of_two_arrays_349.rs),  | March 09, 2024 | No |
@@ -330,3 +331,4 @@ pie title Problems Solved by Language
 | 3191 | Minimum Operations to Make Binary Array Elements Equal to One I | [Python](./python/minimum_operations_to_make_binary_array_elements_equal_to_one_i_3191.py), [Rust](./rust/src/minimum_operations_to_make_binary_array_elements_equal_to_one_i_3191.rs),  | March 19, 2025 | No |
 | 3396 | Minimum Number of Operations to Make Elements in Array Distinct | [Rust](./rust/src/minimum_number_of_operations_to_make_elements_in_array_distinct_3396.rs),  | April 07, 2025 | No |
 | 3545 | Minimum Deletions for At Most K Distinct Characters | [CPP](./C/3545.minimum_deletions_for_at_most_k_distinct_characters.cpp),  | December 22, 2026 | No |
+| 3894 | Traffic Signal Color | [CPP](./C/3894.traffic_signal_color.cpp), [Rust](./rust/src/traffic_signal_color_3894.rs),  | December 27, 2026 | No |
