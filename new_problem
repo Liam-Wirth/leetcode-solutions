@@ -26,6 +26,7 @@ problem_id_number: {
 
 api_problems: dict = pickle.load(open("assets/filtered_probs.pkl", "rb"))
 solved: dict = json.load(open("assets/problems.json", "r"))
+refreshed: bool = False
 from readme.parser import Language, FileConfig, SUPPORTED_FILES
 
 def format_filename(slug: str, problem_number: int, file_config: FileConfig) -> str:
@@ -87,9 +88,10 @@ def create_problem(problem_number: int, language: Language) -> Optional[str]:
     """
     try:
         # Get problem info, refreshing the cached list in case the problem is newer than it
-        global api_problems
-        if str(problem_number) not in api_problems:
+        global api_problems, refreshed
+        if str(problem_number) not in api_problems and not refreshed:
             print(f"Problem {problem_number} not in the cached problem list, refreshing it...")
+            refreshed = True
             api_problems = refresh_problem_list()
         if str(problem_number) not in api_problems:
             print(f"Problem {problem_number} not found")
@@ -137,17 +139,49 @@ def create_problem(problem_number: int, language: Language) -> Optional[str]:
         print(f"Error creating problem: {e}")
         return None
 
+def parse_numbers(args: list[str]) -> list[int]:
+    text = " ".join(args)
+    for char in "{},":
+        text = text.replace(char, " ")
+    return list(dict.fromkeys(int(n) for n in text.split()))
+
+def create_batch(problem_numbers: list[int], language: Language) -> None:
+    created: list[str] = []
+    for number in problem_numbers:
+        existing = solved.get(str(number), {}).get("languages", {}).get(language.value)
+        if existing and os.path.exists(existing):
+            print(f"Skipping {number}: already solved in {language.value} ({existing})")
+        elif file_path := create_problem(number, language):
+            created.append(file_path)
+
+    if not created:
+        print("Nothing to open")
+        return
+    if input(f"Open {len(created)} file(s)? (y/n): ").lower() in ['y', 'yes']:
+        _ = subprocess.run(["nvim", *created])
+    if input("Update README? (y/n): ").lower() in ['y', 'yes']:
+        _ = subprocess.run([sys.executable, "update_readme.py"])
+
 def main():
     """CLI interface"""
     if len(sys.argv) < 3:
-        print("Usage: new_problem <problem_number> <language>")
+        print("Usage: new_problem <problem_number>... <language>")
+        print("  e.g. new_problem 49 cpp")
+        print("       new_problem {49,56,128} cpp")
         return
         
     try:
-        problem_number = int(sys.argv[1])
-        lang = sys.argv[2].upper()
+        problem_numbers = parse_numbers(sys.argv[1:-1])
+        if not problem_numbers:
+            raise ValueError("no problem numbers given")
+        lang = sys.argv[-1].upper()
         lang = lang.replace("C++", "CPP") # this is just in case the user (me) wants to put in C++ instead of cpp
         language = Language[lang]
+
+        if len(problem_numbers) > 1:
+            create_batch(problem_numbers, language)
+            return
+        problem_number = problem_numbers[0]
         
         # Check if problem is already solved
         if str(problem_number) in solved:

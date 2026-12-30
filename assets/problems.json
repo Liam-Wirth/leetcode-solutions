@@ -176,6 +176,7 @@
     "date": 1734989321,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/128.longest_consecutive_sequence.cpp",
       "Java": "./Java/128.longest-consecutive-sequence.java",
       "Python": "./python/longest_consecutive_sequence_128.py"
     },
@@ -360,6 +361,7 @@
     "date": 1656453122,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/1470.shuffle_the_array.cpp",
       "Ruby": "./Ruby/1470.shuffle-the-array.rb"
     },
     "name": "Shuffle the Array",
@@ -822,6 +824,17 @@
     "slug": "build-array-from-permutation",
     "writeup": false
   },
+  "1929": {
+    "Tags": null,
+    "date": 1709760072,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/1929.concatenation_of_array.cpp"
+    },
+    "name": "Concatenation of Array",
+    "slug": "concatenation-of-array",
+    "writeup": false
+  },
   "1930": {
     "Tags": null,
     "date": 1735953457,
@@ -985,6 +998,17 @@
     },
     "name": "Isomorphic Strings",
     "slug": "isomorphic-strings",
+    "writeup": false
+  },
+  "2053": {
+    "Tags": null,
+    "date": 1798664285,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/2053.kth_distinct_string_in_an_array.cpp"
+    },
+    "name": "Kth Distinct String in an Array",
+    "slug": "kth-distinct-string-in-an-array",
     "writeup": false
   },
   "2058": {
@@ -1152,6 +1176,7 @@
     "date": 1707594260,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/217.contains_duplicate.cpp",
       "Rust": "./rust/src/contains_duplicate_217.rs"
     },
     "name": "Contains Duplicate",
@@ -1478,6 +1503,7 @@
     "date": 1707597522,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/242.valid_anagram.cpp",
       "Rust": "./rust/src/valid_anagram_242.rs"
     },
     "name": "Valid Anagram",
@@ -1649,6 +1675,7 @@
     "date": 1735179341,
     "date_source": "api",
     "languages": {
+      "Elixir": "./elixir/add_digits_258.exs",
       "Python": "./python/add_digits_258.py"
     },
     "name": "Add Digits",
@@ -2227,6 +2254,7 @@
     "date": 1710885766,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/347.top_k_frequent_elements.cpp",
       "Rust": "./rust/src/top_k_frequent_elements_347.rs"
     },
     "name": "Top K Frequent Elements",
@@ -2357,6 +2385,19 @@
     "slug": "is-subsequence",
     "writeup": false
   },
+  "3964": {
+    "Tags": [
+      "Revisit"
+    ],
+    "date": 1798499775,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/3964.minimum_lights_to_illuminate_a_road.cpp"
+    },
+    "name": "Minimum Lights to Illuminate a Road",
+    "slug": "minimum-lights-to-illuminate-a-road",
+    "writeup": false
+  },
   "4": {
     "Tags": [
       "Revisit"
@@ -2437,11 +2478,23 @@
     "slug": "rotate-image",
     "writeup": false
   },
+  "485": {
+    "Tags": null,
+    "date": 1798492891,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/485.max_consecutive_ones.cpp"
+    },
+    "name": "Max Consecutive Ones",
+    "slug": "max-consecutive-ones",
+    "writeup": false
+  },
   "49": {
     "Tags": null,
     "date": 1707259929,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/49.group_anagrams.cpp",
       "Python": "./python/group_anagrams_49.py",
       "Rust": "./rust/src/group_anagrams_49.rs"
     },
@@ -2549,6 +2602,17 @@
     },
     "name": "Encode and Decode TinyURL",
     "slug": "encode-and-decode-tinyurl",
+    "writeup": false
+  },
+  "56": {
+    "Tags": null,
+    "date": 1798499198,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/56.merge_intervals.cpp"
+    },
+    "name": "Merge Intervals",
+    "slug": "merge-intervals",
     "writeup": false
   },
   "57": {

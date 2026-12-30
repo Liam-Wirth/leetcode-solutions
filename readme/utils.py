@@ -1,4 +1,5 @@
 import os
+import re
 import git
 import datetime
 from functools import lru_cache
@@ -26,6 +27,17 @@ def commit_date_info(repo_path: str, file_path: str) -> Optional[float]:
     if times:
         return float(min(times))
     return datetime.datetime.now().timestamp()
+
+
+GENERATED_CHART = re.compile(
+    r"# Chart:\n```mermaid\npie title Problems Solved by Language\n.*?```\n"
+    r"(?:\s*!\[Ranking Graph\]\([^)]*\)\n)?\n*",
+    re.DOTALL,
+)
+
+
+def strip_generated_chart(text: str) -> str:
+    return GENERATED_CHART.sub("", text)
 
 
 def create_markdown_table(sorted_problem_entries: List[Any]) -> tuple[str, int]:

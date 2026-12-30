@@ -37,7 +37,8 @@ SUPPORTED_FILES: Dict[str, FileConfig] = {
     ".rkt": FileConfig(".rkt", Language.RACKET, parse_format="underscore"),
     ".sql": FileConfig(".sql", Language.SQL, parse_format="underscore"),
     ".js": FileConfig(".js", Language.JS, parse_format="underscore"),
-    ".ex": FileConfig(".ex", Language.ELIXIR, parse_format="underscore")
+    ".ex": FileConfig(".ex", Language.ELIXIR, parse_format="underscore"),
+    ".exs": FileConfig(".exs", Language.ELIXIR, parse_format="underscore"),
 }
 
 SKIP_FILES = {"lib.rs", "main.rs", "update_readme.py", "README.md", "update_dates.py", "utils.py", "api_testing.py", "api_probs_parse.py", "parser.py", "problem_list.py"}

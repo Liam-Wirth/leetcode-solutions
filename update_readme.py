@@ -26,7 +26,7 @@ sys.path.append(os.path.join(REPO_ROOT, "readme"))
 from readme.api_testing import (
     fetch_user_info,
 )
-from readme.utils import create_markdown_table
+from readme.utils import create_markdown_table, strip_generated_chart
 from readme.parser import parse_solution_file
 from readme.update_dates import update_dates
 from readme.problem_list import refresh_problem_list
@@ -253,7 +253,7 @@ with Progress(
 
     subprocess.run([sys.executable, "assets/graphrank.py"])
     if start_index != 0:
-        before_table: str = "".join(content[:start_index])
+        before_table: str = strip_generated_chart("".join(content[:start_index]))
         with open("README.md", "w") as file:
             file.write(before_table)
             file.write("# Chart:\n")
@@ -263,6 +263,8 @@ with Progress(
             file.write(str(revisit_count))
             file.write("\n")
             file.write(markdown_table)
+    else:
+        progress.log("[red]README.md not updated: no 'List of Problems Solved' heading found")
     # --- 8) Serialize everything back out ---
     assets_dir = os.path.dirname(problems_ser)
     os.makedirs(assets_dir, exist_ok=True)

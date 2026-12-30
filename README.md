@@ -24,31 +24,13 @@ Honestly, this repo primarily exists for personal use, and logging my improvemen
 |**January 8th 2024**| Fastest time to solve a problem, 46 seconds | [Leetcode 2255 Count prefixes of a given string](count_prefixes_of_a_given_string_2255.rs) |
 | **March 4th 2025** | Can't believe I'm saying this, but I have my first AMAZON interview!!!!! It's for an internship!!! | N/A (I probably won't get the job, but this is still crazy! )|
 
-# Chart:
-```mermaid
-pie title Problems Solved by Language
-    "Rust": 137
-    "Ruby": 13
-    "Java": 25
-    "Python": 75
-    "C": 6
-    "CPP": 7
-    "Elixir": 1
-    "JavaScript": 2
-    "Racket": 1
-    "SQL": 2
-```
-
-![Ranking Graph](assets/rankings_plot.png)
-
-
 # List of Problems Solved
 # Chart:
 ```mermaid
 pie title Problems Solved by Language
     "C": 6
-    "CPP": 25
-    "Elixir": 1
+    "CPP": 36
+    "Elixir": 2
     "Java": 26
     "JavaScript": 2
     "Python": 112
@@ -60,7 +42,7 @@ pie title Problems Solved by Language
 
 ![Ranking Graph](assets/rankings_plot.png)
 
-### Problems Marked "Revisit": 34
+### Problems Marked "Revisit": 35
 | Problem Number | Problem Name | Language | Estimated Solved Date| WriteSolution? |
 |--------------|----------------|---------|-----------------------|----------------|
 | 1 | Two Sum | [CPP](./C/1.two_sum.cpp), [Java](./Java/1.two-sum.java), [Rust](./rust/src/two_sum_1.rs),  | April 04, 2022 | No |
@@ -88,8 +70,9 @@ pie title Problems Solved by Language
 | 41 | First Missing Positive | [Rust](./rust/src/first_missing_positive_41.rs),  | March 25, 2024 | No |
 | 46 | Permutations | [Java](./Java/46.permutations.java),  | June 11, 2022 | No |
 | 48 | Rotate Image | [Java](./Java/48.rotate-image.java), [Ruby](./Ruby/48.rotate-image.rb),  | December 10, 2022 | No |
-| 49 | Group Anagrams | [Python](./python/group_anagrams_49.py), [Rust](./rust/src/group_anagrams_49.rs),  | February 06, 2024 | No |
+| 49 | Group Anagrams | [CPP](./C/49.group_anagrams.cpp), [Python](./python/group_anagrams_49.py), [Rust](./rust/src/group_anagrams_49.rs),  | February 06, 2024 | No |
 | 53 | Maximum Subarray | [Rust](./rust/src/maximum_subarray_53.rs),  | March 04, 2025 | No |
+| 56 | Merge Intervals | [CPP](./C/56.merge_intervals.cpp),  | December 28, 2026 | No |
 | 57 | Insert Interval | [Rust](./rust/src/insert_interval_57.rs),  | January 15, 2023 | No |
 | 58 | Length of Last Word | [Rust](./rust/src/length_of_last_word_58.rs),  | March 31, 2024 | No |
 | 59 | Spiral Matrix II | [Rust](./rust/src/spiral_matrix_ii_59.rs),  | March 04, 2025 | No |
@@ -104,7 +87,7 @@ pie title Problems Solved by Language
 | 88 | Merge Sorted Array | [CPP](./C/88.merge_sorted_array.cpp), [Python](./python/merge_sorted_array_88.py), [Rust](./rust/src/merge_sorted_array_88.rs),  | December 27, 2024 | No |
 | 103 | Binary Tree Zigzag Level Order Traversal | [Python](./python/binary_tree_zigzag_level_order_traversal_103.py),  | March 01, 2025 | No |
 | 125 | Valid Palindrome | [Python](./python/valid_palindrome_125.py), [Rust](./rust/src/valid_palindrome_125.rs),  | March 06, 2024 | No |
-| 128 | Longest Consecutive Sequence | [Java](./Java/128.longest-consecutive-sequence.java), [Python](./python/longest_consecutive_sequence_128.py),  | December 23, 2024 | No |
+| 128 | Longest Consecutive Sequence | [CPP](./C/128.longest_consecutive_sequence.cpp), [Java](./Java/128.longest-consecutive-sequence.java), [Python](./python/longest_consecutive_sequence_128.py),  | December 23, 2024 | No |
 | 129 | Sum Root to Leaf Numbers | [Rust](./rust/src/sum_root_to_leaf_numbers_129.rs),  | April 14, 2024 | No |
 | 136 | Single Number | [Rust](./rust/src/single_number_136.rs),  | February 10, 2024 | No |
 | 141 | Linked List Cycle | [Python](./python/linked_list_cycle_141.py),  | March 06, 2024 | No |
@@ -119,14 +102,14 @@ pie title Problems Solved by Language
 | 207 | Course Schedule | [Python](./python/course_schedule_207.py), [Rust](./rust/src/course_schedule_207.rs),  | January 24, 2025 | No |
 | 208 | Implement Trie (Prefix Tree) | [CPP](./C/208.implement_trie_prefix_tree.cpp),  | December 09, 2026 | No |
 | 210 | Course Schedule II | [Rust](./rust/src/course_schedule_ii_210.rs),  | January 27, 2025 | No |
-| 217 | Contains Duplicate | [Rust](./rust/src/contains_duplicate_217.rs),  | February 10, 2024 | No |
+| 217 | Contains Duplicate | [CPP](./C/217.contains_duplicate.cpp), [Rust](./rust/src/contains_duplicate_217.rs),  | February 10, 2024 | No |
 | 231 | Power of Two | [Python](./python/power_of_two_231.py),  | February 18, 2024 | [Yes](assets/writeups/231.md)|
 | 232 | Implement Queue using Stacks | [Rust](./rust/src/implement_queue_using_stacks_232.rs),  | January 29, 2024 | No |
 | 234 | Palindrome Linked List | [Python](./python/palindrome_linked_list_234.py), [Rust](./rust/src/palindrome_linked_list_234.rs),  | February 03, 2025 | [Yes](assets/writeups/234.md)|
 | 237 | Delete Node in a Linked List | [C](./C/237.delete-node-in-linked-list.c), [Python](./python/delete_node_in_linked_list_237.py),  | May 05, 2024 | No |
 | 238 | Product of Array Except Self | [CPP](./C/238.product-of-array-except-self.cpp),  | March 14, 2024 | No |
-| 242 | Valid Anagram | [Rust](./rust/src/valid_anagram_242.rs),  | February 10, 2024 | No |
-| 258 | Add Digits | [Python](./python/add_digits_258.py),  | December 25, 2024 | No |
+| 242 | Valid Anagram | [CPP](./C/242.valid_anagram.cpp), [Rust](./rust/src/valid_anagram_242.rs),  | February 10, 2024 | No |
+| 258 | Add Digits | [Elixir](./elixir/add_digits_258.exs), [Python](./python/add_digits_258.py),  | December 25, 2024 | No |
 | 268 | Missing Number | [Rust](./rust/src/missing_number_268.rs),  | February 19, 2024 | No |
 | 271 | Encode and Decode Strings | [Python](./python/encode_and_decode_strings_271.py),  | May 09, 2024 | No |
 | 283 | Move Zeroes | [Rust](./rust/src/move_zeroes_283.rs),  | December 25, 2024 | No |
@@ -135,7 +118,7 @@ pie title Problems Solved by Language
 | 310 | Minimum Height Trees | [CPP](./C/310.minimum-height-trees.cpp),  | April 23, 2024 | No |
 | 319 | Bulb Switcher | [CPP](./C/319.bulb_switcher.cpp),  | December 23, 2026 | No |
 | 344 | Reverse String | [Rust](./rust/src/reverse_string_344.rs),  | June 01, 2024 | No |
-| 347 | Top K Frequent Elements | [Rust](./rust/src/top_k_frequent_elements_347.rs),  | March 19, 2024 | No |
+| 347 | Top K Frequent Elements | [CPP](./C/347.top_k_frequent_elements.cpp), [Rust](./rust/src/top_k_frequent_elements_347.rs),  | March 19, 2024 | No |
 | 349 | Intersection of Two Arrays | [Rust](./rust/src/intersection_of_two_arrays_349.rs),  | March 09, 2024 | No |
 | 367 | Valid Perfect Square | [Ruby](./Ruby/367.valid-perfect-square.rb),  | June 14, 2022 | No |
 | 371 | Sum of Two Integers | [C](./C/371.sum-of-two-integers.c),  | December 19, 2024 | No |
@@ -146,6 +129,7 @@ pie title Problems Solved by Language
 | 404 | Sum of Left Leaves | [Rust](./rust/src/sum_of_left_leaves_404.rs),  | April 13, 2024 | No |
 | 442 | Find All Duplicates in an Array | [Rust](./rust/src/find_all_duplicates_in_array_442.rs),  | March 24, 2024 | No |
 | 451 | Sort Characters By Frequency | [Rust](./rust/src/sort_characters_by_frequency_451.rs),  | February 07, 2024 | No |
+| 485 | Max Consecutive Ones | [CPP](./C/485.max_consecutive_ones.cpp),  | December 28, 2026 | No |
 | 494 | Target Sum | [Python](./python/target_sum_494.py),  | December 26, 2024 | No |
 | 506 | Relative Ranks | [Rust](./rust/src/relative_ranks_506.rs),  | May 07, 2024 | No |
 | 509 | Fibonacci Number | [Python](./python/fibonacci_number_509.py),  | February 27, 2025 | No |
@@ -206,7 +190,7 @@ pie title Problems Solved by Language
 | 1422 | Maximum Score After Splitting a String | [Python](./python/maximum_score_after_splitting_a_string_1422.py),  | January 03, 2025 | No |
 | 1429 | First Unique Number | [Python](./python/first_unique_number_1429.py),  | March 10, 2025 | No |
 | 1455 | Check If a Word Occurs As a Prefix of Any Word in a Sentence | [Python](./python/check_if_a_word_occurs_as_a_prefix_of_any_word_in_a_sentence_1455.py), [Rust](./rust/src/check_if_a_word_occurs_as_a_prefix_of_any_word_in_a_sentence_1455.rs),  | December 01, 2024 | No |
-| 1470 | Shuffle the Array | [Ruby](./Ruby/1470.shuffle-the-array.rb),  | June 28, 2022 | [Yes](assets/writeups/1470.md)|
+| 1470 | Shuffle the Array | [CPP](./C/1470.shuffle_the_array.cpp), [Ruby](./Ruby/1470.shuffle-the-array.rb),  | June 28, 2022 | [Yes](assets/writeups/1470.md)|
 | 1480 | Running Sum of 1d Array | [Java](./Java/1480.running-sum-of-1-d-array.java), [Ruby](./Ruby/1480.running-sum-of-1-d-array.rb), [Rust](./rust/src/running_sum_of_1_d_array_1480.rs),  | June 07, 2022 | [Yes](assets/writeups/1480.md)|
 | 1481 | Least Number of Unique Integers after K Removals | [Rust](./rust/src/least_number_of_unique_integers_after_k_removals_1481.rs),  | February 15, 2024 | No |
 | 1486 | XOR Operation in an Array | [Python](./python/xor_operation_in_an_array_1486.py), [Rust](./rust/src/XOR_operation_in_an_array_1486.rs),  | January 08, 2025 | No |
@@ -241,6 +225,7 @@ pie title Problems Solved by Language
 | 1910 | Remove All Occurrences of a Substring | [Python](./python/remove_all_occurrences_of_a_substring_1910.py),  | February 11, 2025 | No |
 | 1915 | Number of Wonderful Substrings | [Python](./python/number_of_wonderful_substrings_1915.py),  | April 30, 2024 | No |
 | 1920 | Build Array from Permutation | [Ruby](./Ruby/1920.build-array-from-permutation.rb), [Rust](./rust/src/build_array_from_permutation_1920.rs),  | June 07, 2022 | No |
+| 1929 | Concatenation of Array | [CPP](./C/1929.concatenation_of_array.cpp),  | March 06, 2024 | No |
 | 1930 | Unique Length-3 Palindromic Subsequences | [Python](./python/unique_length_3_palindromic_subsequences_1930.py),  | January 03, 2025 | No |
 | 1961 | Check If String Is a Prefix of Array | [Python](./python/check_if_string_is_a_prefix_of_array_1961.py), [Rust](./rust/src/check_if_string_is_a_prefix_of_array_1961.rs),  | January 08, 2025 | No |
 | 1971 | Find if Path Exists in Graph | [CPP](./C/1971.find-if-path-exists-in-graph.cpp),  | April 21, 2024 | No |
@@ -250,6 +235,7 @@ pie title Problems Solved by Language
 | 2000 | Reverse Prefix of Word | [Rust](./rust/src/reverse_prefix_of_word_2000.rs),  | May 01, 2024 | No |
 | 2011 | Final Value of Variable After Performing Operations | [Python](./python/final_value_of_variable_after_performing_operations_2011.py), [Rust](./rust/src/final_value_of_variable_after_performing_operations_2011.rs),  | December 25, 2024 | No |
 | 2017 | Grid Game | [Rust](./rust/src/grid_game_2017.rs),  | January 20, 2025 | No |
+| 2053 | Kth Distinct String in an Array | [CPP](./C/2053.kth_distinct_string_in_an_array.cpp),  | December 30, 2026 | No |
 | 2058 | Find the Minimum and Maximum Number of Nodes Between Critical Points | [Python](./python/find_minimum_and_maximum_number_of_nodes_between_critical_points_2058.py),  | July 05, 2024 | No |
 | 2062 | Count Vowel Substrings of a String | [CPP](./C/2062.count_vowel_substrings_of_a_string.cpp),  | December 22, 2026 | No |
 | 2104 | Sum of Subarray Ranges | [CPP](./C/2104.sum_of_subarray_ranges.cpp),  | December 23, 2026 | No |
@@ -332,3 +318,4 @@ pie title Problems Solved by Language
 | 3396 | Minimum Number of Operations to Make Elements in Array Distinct | [Rust](./rust/src/minimum_number_of_operations_to_make_elements_in_array_distinct_3396.rs),  | April 07, 2025 | No |
 | 3545 | Minimum Deletions for At Most K Distinct Characters | [CPP](./C/3545.minimum_deletions_for_at_most_k_distinct_characters.cpp),  | December 22, 2026 | No |
 | 3894 | Traffic Signal Color | [CPP](./C/3894.traffic_signal_color.cpp), [Rust](./rust/src/traffic_signal_color_3894.rs),  | December 27, 2026 | No |
+| 3964 | Minimum Lights to Illuminate a Road | [CPP](./C/3964.minimum_lights_to_illuminate_a_road.cpp),  | December 28, 2026 | No |
