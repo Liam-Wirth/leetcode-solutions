@@ -29,7 +29,7 @@ Honestly, this repo primarily exists for personal use, and logging my improvemen
 ```mermaid
 pie title Problems Solved by Language
     "C": 6
-    "CPP": 36
+    "CPP": 43
     "Elixir": 2
     "Java": 26
     "JavaScript": 2
@@ -59,14 +59,14 @@ pie title Problems Solved by Language
 | 14 | Longest Common Prefix | [Ruby](./Ruby/14.longest-common-prefix.rb),  | June 26, 2022 | No |
 | 17 | Letter Combinations of a Phone Number | [Java](./Java/17.letter-combinations-of-a-phone-number.java),  | June 19, 2022 | No |
 | 19 | Remove Nth Node From End of List | [Python](./python/remove_nth_node_from_end_of_list_19.py), [Rust](./rust/src/remove_nth_node_from_end_of_list_19.rs),  | March 03, 2024 | No |
-| 20 | Valid Parentheses | [Java](./Java/20.valid-parentheses.java),  | June 15, 2022 | No |
+| 20 | Valid Parentheses | [CPP](./C/20.valid_parentheses.cpp), [Java](./Java/20.valid-parentheses.java),  | June 15, 2022 | No |
 | 21 | Merge Two Sorted Lists | [Rust](./rust/src/merge_two_sorted_lists_21.rs),  | July 28, 2023 | No |
 | 26 | Remove Duplicates from Sorted Array | [Java](./Java/26.remove-duplicates-from-sorted-array.java), [Python](./python/remove_duplicates_from_sorted_array_26.py), [Rust](./rust/src/remove-duplicates-from-sorted-array_26.rs),  | November 11, 2022 | No |
 | 27 | Remove Element | [Python](./python/remove_element_27.py), [Rust](./rust/src/remove_element_27.rs),  | December 25, 2024 | No |
 | 28 | Find the Index of the First Occurrence in a String | [Rust](./rust/src/find_index_of_first_occurence_in_string_28.rs),  | April 04, 2024 | No |
 | 33 | Search in Rotated Sorted Array | [Python](./python/search_in_rotated_sorted_array_33.py),  | March 10, 2025 | No |
 | 35 | Search Insert Position | [Python](./python/search_insert_position_35.py),  | February 02, 2025 | No |
-| 36 | Valid Sudoku | [Python](./python/valid_sudoku_36.py), [Rust](./rust/src/valid_sudoku_36.rs),  | December 23, 2024 | No |
+| 36 | Valid Sudoku | [CPP](./C/36.valid_sudoku.cpp), [Python](./python/valid_sudoku_36.py), [Rust](./rust/src/valid_sudoku_36.rs),  | December 23, 2024 | No |
 | 41 | First Missing Positive | [Rust](./rust/src/first_missing_positive_41.rs),  | March 25, 2024 | No |
 | 46 | Permutations | [Java](./Java/46.permutations.java),  | June 11, 2022 | No |
 | 48 | Rotate Image | [Java](./Java/48.rotate-image.java), [Ruby](./Ruby/48.rotate-image.rb),  | December 10, 2022 | No |
@@ -111,7 +111,8 @@ pie title Problems Solved by Language
 | 242 | Valid Anagram | [CPP](./C/242.valid_anagram.cpp), [Rust](./rust/src/valid_anagram_242.rs),  | February 10, 2024 | No |
 | 258 | Add Digits | [Elixir](./elixir/add_digits_258.exs), [Python](./python/add_digits_258.py),  | December 25, 2024 | No |
 | 268 | Missing Number | [Rust](./rust/src/missing_number_268.rs),  | February 19, 2024 | No |
-| 271 | Encode and Decode Strings | [Python](./python/encode_and_decode_strings_271.py),  | May 09, 2024 | No |
+| 271 | Encode and Decode Strings | [CPP](./C/271.encode_and_decode_strings.cpp), [Python](./python/encode_and_decode_strings_271.py),  | December 30, 2026 | No |
+| 278 | First Bad Version | [CPP](./C/278.first_bad_version.cpp),  | January 01, 2027 | No |
 | 283 | Move Zeroes | [Rust](./rust/src/move_zeroes_283.rs),  | December 25, 2024 | No |
 | 287 | Find the Duplicate Number | [Rust](./rust/src/find_the_duplicate_number_287.rs),  | March 23, 2024 | No |
 | 290 | Word Pattern | [Rust](./rust/src/word_pattern_290.rs),  | June 28, 2022 | No |
@@ -139,7 +140,7 @@ pie title Problems Solved by Language
 | 535 | Encode and Decode TinyURL | [Python](./python/encode_and_decode_tinyurl_535.py),  | February 02, 2025 | No |
 | 606 | Construct String from Binary Tree | [CPP](./C/606.construct_string_from_binary_tree.cpp), [Java](./Java/606.construct_string_from_binary_tree.java), [Python](./python/construct_string_from_binary_tree_606.py),  | December 11, 2026 | No |
 | 623 | Add One Row to Tree | [Rust](./rust/src/add_one_row_to_tree_623.rs),  | April 16, 2024 | No |
-| 645 | Set Mismatch | [Rust](./rust/src/set_mismatch_645.rs),  | January 21, 2024 | No |
+| 645 | Set Mismatch | [CPP](./C/645.set_mismatch.cpp), [Rust](./rust/src/set_mismatch_645.rs),  | January 21, 2024 | No |
 | 647 | Palindromic Substrings | [Rust](./rust/src/palindromic_strings_647.rs),  | February 10, 2024 | No |
 | 678 | Valid Parenthesis String | [Rust](./rust/src/valid_parenthesis_string_678.rs),  | April 07, 2024 | No |
 | 680 | Valid Palindrome II | [Java](./Java/680.valid-palindrome-II.java),  | April 04, 2022 | No |
@@ -217,6 +218,7 @@ pie title Problems Solved by Language
 | 1757 | Recyclable and Low Fat Products | [SQL](./sql/recyclable_and_low_fat_products_1757.sql),  | January 07, 2025 | No |
 | 1768 | Merge Strings Alternately | [Rust](./rust/src/merge_strings_alternately_1768.rs),  | April 01, 2024 | No |
 | 1780 | Check if Number is a Sum of Powers of Three | [Python](./python/check_if_number_is_a_sum_of_powers_of_three_1780.py),  | March 03, 2025 | No |
+| 1791 | Find Center of Star Graph | [CPP](./C/1791.find_center_of_star_graph.cpp),  | December 31, 2026 | No |
 | 1800 | Maximum Ascending Subarray Sum | [Python](./python/maximum_ascending_subarray_sum_1800.py), [Rust](./rust/src/maximum_ascending_subarray_sum_1800.rs),  | February 04, 2025 | No |
 | 1822 | Sign of the Product of an Array | [Rust](./rust/src/sign_of_the_product_of_an_array_1822.rs),  | July 26, 2022 | No |
 | 1823 | Find the Winner of the Circular Game | [Python](./python/find_the_winner_of_the_circular_game_1823.py), [Rust](./rust/src/find_the_winner_of_the_circular_game_1823.rs),  | July 08, 2024 | No |
@@ -271,6 +273,7 @@ pie title Problems Solved by Language
 | 2460 | Apply Operations to an Array | [Python](./python/apply_operations_to_an_array_2460.py),  | February 28, 2025 | No |
 | 2467 | Most Profitable Path in a Tree | [CPP](./C/2467.most_profitable_path_in_a_tree.cpp),  | February 24, 2025 | No |
 | 2471 | Minimum Number of Operations to Sort a Binary Tree by Level | [Python](./python/minimum_number_of_operations_to_sort_a_binary_tree_by_level_2471.py),  | December 22, 2024 | No |
+| 2473 | Minimum Cost to Buy Apples | [CPP](./C/2473.minimum_cost_to_buy_apples.cpp),  | December 31, 2026 | No |
 | 2485 | Find the Pivot Integer | [Rust](./rust/src/find_pivot_integer_2485.rs),  | March 14, 2024 | No |
 | 2486 | Append Characters to String to Make Subsequence | [Python](./python/append_characters_to_string_to_make_subsequence_2486.py),  | June 03, 2024 | No |
 | 2487 | Remove Nodes From Linked List | [Rust](./rust/src/remove_nodes_from_a_linked_list_2487.rs),  | May 06, 2024 | No |

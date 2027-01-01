@@ -714,6 +714,17 @@
     "slug": "check-if-number-is-a-sum-of-powers-of-three",
     "writeup": false
   },
+  "1791": {
+    "Tags": null,
+    "date": 1798746737,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/1791.find_center_of_star_graph.cpp"
+    },
+    "name": "Find Center of Star Graph",
+    "slug": "find-center-of-star-graph",
+    "writeup": false
+  },
   "1800": {
     "Tags": [
       "Revisit"
@@ -936,6 +947,7 @@
     "date": 1655316212,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/20.valid_parentheses.cpp",
       "Java": "./Java/20.valid-parentheses.java"
     },
     "name": "Valid Parentheses",
@@ -1567,6 +1579,17 @@
     "slug": "minimum-number-of-operations-to-sort-a-binary-tree-by-level",
     "writeup": false
   },
+  "2473": {
+    "Tags": null,
+    "date": 1798756922,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/2473.minimum_cost_to_buy_apples.cpp"
+    },
+    "name": "Minimum Cost to Buy Apples",
+    "slug": "minimum-cost-to-buy-apples",
+    "writeup": false
+  },
   "2485": {
     "Tags": null,
     "date": 1710451201,
@@ -1803,9 +1826,10 @@
     "Tags": [
       "Revisit"
     ],
-    "date": 1715315742.0,
-    "date_source": "git",
+    "date": 1798677180,
+    "date_source": "api",
     "languages": {
+      "CPP": "./C/271.encode_and_decode_strings.cpp",
       "Python": "./python/encode_and_decode_strings_271.py"
     },
     "name": "Encode and Decode Strings",
@@ -1832,6 +1856,17 @@
     },
     "name": "Find the Maximum Achievable Number",
     "slug": "find-the-maximum-achievable-number",
+    "writeup": false
+  },
+  "278": {
+    "Tags": null,
+    "date": 1798837882,
+    "date_source": "api",
+    "languages": {
+      "CPP": "./C/278.first_bad_version.cpp"
+    },
+    "name": "First Bad Version",
+    "slug": "first-bad-version",
     "writeup": false
   },
   "2787": {
@@ -2299,6 +2334,7 @@
     "date": 1734990816,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/36.valid_sudoku.cpp",
       "Python": "./python/valid_sudoku_36.py",
       "Rust": "./rust/src/valid_sudoku_36.rs"
     },
@@ -2691,6 +2727,7 @@
     "date": 1705891217,
     "date_source": "api",
     "languages": {
+      "CPP": "./C/645.set_mismatch.cpp",
       "Rust": "./rust/src/set_mismatch_645.rs"
     },
     "name": "Set Mismatch",
